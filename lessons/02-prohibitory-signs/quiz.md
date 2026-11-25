@@ -2,7 +2,7 @@
 
 Use the numbered signs. Reply in the chat with your eleven choices and one sentence for the reasoning check. Put a question mark after any guess.
 
-![1 blue circle with one red slash. 2 blue circle with a red cross. 3 blue circle with one red slash and a plate reading No loading/unloading, weekdays 4–6 pm. 4 red-ringed 2.3m with sideways arrows. 5 red-ringed 4.5m with vertical arrows. 6 red-ringed 10 TONNES. 7 red-ringed 60. 8 crossed-out horn. 9 crossed-out motorcycle and pedal cycle. 10 white bar across a red circle. 11 crossed-out right arrow. 12 crossed-out pair of cars. 13 crossed-out lorry. 14 crossed-out multi-axle lorries.](quiz-signs.svg)
+![1 blue circle with one red slash. 2 blue circle with a red cross. 3 blue circle with one red slash and a plate reading No loading/unloading, weekdays 4–6 pm. 4 red-ringed 2.3m with sideways arrows. 5 red-ringed 4.5m with vertical arrows. 6 red-ringed 10 TONNES. 7 red-ringed 60. 8 crossed-out horn. 9 crossed-out motorcycle and pedal cycle. 10 white bar across a red circle. 11 crossed-out right arrow. 12 crossed-out pair of cars. 13 crossed-out lorry. 14 crossed-out multi-axle lorries.](quiz-signs.png)
 
 1. At sign 1, your passenger is already at the curb. What may you do?
    - A. Stop briefly for immediate boarding, if safe.

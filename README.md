@@ -4,6 +4,14 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 
 - Start at [the current checkpoint](PROGRESS.md) for the pending quiz, scores, and topics to revisit.
 - See [the syllabus](SYLLABUS.md) for coverage, official sources, and the readiness benchmark.
-- Study or revisit [Lesson 1 · Mandatory and priority signs](lessons/01-mandatory-signs/lesson.md). Each lesson has its own folder so its notes, quiz, and illustrations can be edited together.
+
+## Lessons and quizzes
+
+| Topic | Lesson | Quiz |
+| --- | --- | --- |
+| 1 · Mandatory and priority signs | [Lesson 1](lessons/01-mandatory-signs/lesson.md) | [Quiz 1](lessons/01-mandatory-signs/quiz.md) |
+| 2 · Prohibitory signs | [Lesson 2](lessons/02-prohibitory-signs/lesson.md) | [Quiz 2](lessons/02-prohibitory-signs/quiz.md) |
+
+Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
 Keep the repository private.

@@ -2,7 +2,7 @@
 
 These signs restrict an action, entry, or a vehicle's size, weight or speed. A red ring tells you to look inside it for the restriction. A supplementary plate can specify times, a section of road, or an exception. [Traffic Police handbook, printed pp. 11–13](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=12) · [Schedule to the Traffic Signs Rules](https://sso.agc.gov.sg/SL/RTA1961-R33?ProvIds=Sc-)
 
-![Prohibitory sign reference covering no entry, turn restrictions, no waiting, no stopping, a loading plate, width, height, weight and speed limits, no horn, no overtaking and restrictions by vehicle type.](reference.svg)
+![Prohibitory sign reference covering no entry, turn restrictions, no waiting, no stopping, a loading plate, width, height, weight and speed limits, no horn, no overtaking and restrictions by vehicle type.](reference.png)
 
 ## Entry, turns and curbside restrictions
 
