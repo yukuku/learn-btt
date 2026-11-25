@@ -2,9 +2,9 @@
 
 ## Active checkpoint
 
-Updated 25 November 2026. [Lesson 1 · Mandatory and priority signs](lessons/01-mandatory-signs/lesson.md) was taught. [Quiz 1](lessons/01-mandatory-signs/quiz.md) multiple choice scored **7/7** (B A C B A B C). The written reasoning check is pending.
+Updated 25 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
 
-Resume with the Quiz 1 reasoning check. Ask whether a full stop is required at each of a STOP and a GIVE WAY sign when the major road is visibly clear, and why. Once the learner has answered, address any misunderstanding, update syllabus coverage, and start prohibitory signs on printed pages 11–13 of the official handbook. Revisit mandatory and priority signs in a later mixed quiz.
+[Lesson 2 · Prohibitory signs](lessons/02-prohibitory-signs/lesson.md) was taught. [Quiz 2](lessons/02-prohibitory-signs/quiz.md) is awaiting answers. Resume by grading the eleven choices and the reasoning check. Accept answers with a question mark to flag a guess. Explain any errors or guesses and ask a fresh check. Once checked, mark prohibitory signs complete and move to warning signs on printed pages 14–18. Add a mixed recall check on Lesson 1 in a later lesson.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -12,7 +12,8 @@ After each study exchange, update this file with the result, open review items, 
 
 | Date | Checkpoint | Result |
 | --- | --- | --- |
-| 25 Nov 2026 | [Quiz 1 · Mandatory and priority signs](lessons/01-mandatory-signs/quiz.md) | Multiple choice 7/7, no guesses marked. Written reasoning check pending. |
+| 25 Nov 2026 | [Quiz 1 · Mandatory and priority signs](lessons/01-mandatory-signs/quiz.md) | Multiple choice 7/7, no guesses marked. Reasoning check correct. |
+| 25 Nov 2026 | [Quiz 2 · Prohibitory signs](lessons/02-prohibitory-signs/quiz.md) | Awaiting answers. |
 
 ## Review queue
 

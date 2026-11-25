@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img">
+  <title>Quiz 2 sign pictures</title>
+  <desc>1 blue circle with one red slash. 2 blue circle with a red cross. 3 blue circle with one red slash and a plate reading No loading/unloading, weekdays 4–6 pm. 4 red-ringed 2.3m with sideways arrows. 5 red-ringed 4.5m with vertical arrows. 6 red-ringed 10 TONNES. 7 red-ringed 60. 8 crossed-out horn. 9 crossed-out motorcycle and pedal cycle. 10 white bar across a red circle. 11 crossed-out right arrow. 12 crossed-out pair of cars. 13 crossed-out lorry. 14 crossed-out multi-axle lorries..</desc>
+  <rect width="720" height="396" fill="#fff"/>
+  <g fill="#18212b" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">
+  <g transform="translate(37 4) scale(.7)"><circle cx="50" cy="50" r="45" fill="#00a9de" stroke="#ed1624" stroke-width="8"/><path d="M23 13 77 87" fill="none" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="72" y="105">1</text>
+  <g transform="translate(181 4) scale(.7)"><circle cx="50" cy="50" r="45" fill="#00a9de" stroke="#ed1624" stroke-width="8"/><path d="M23 13 77 87" fill="none" stroke="#ed1624" stroke-width="8"/><path d="M77 13 23 87" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="216" y="105">2</text>
+  <g transform="translate(325 4) scale(.7)"><circle cx="50" cy="50" r="45" fill="#00a9de" stroke="#ed1624" stroke-width="8"/><path d="M23 13 77 87" fill="none" stroke="#ed1624" stroke-width="8"/><g transform="translate(0 2)"><rect x="4" y="102" width="92" height="31" fill="#ffe16b" stroke="#151515" stroke-width="1.5"/><text x="50" y="114" text-anchor="middle" fill="#151515" font-family="Arial,sans-serif" font-size="8.7">No loading/unloading</text><text x="50" y="126" text-anchor="middle" fill="#151515" font-family="Arial,sans-serif" font-size="9">Weekdays 4–6 pm</text></g></g>
+  <text x="360" y="116">3</text>
+  <g transform="translate(469 4) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><path d="m17 43 13 7-13 7zm66 0-13 7 13 7z" fill="#151515"/><text x="50" y="56" text-anchor="middle" fill="#151515" font-family="Arial,sans-serif" font-size="17">2.3m</text></g>
+  <text x="504" y="105">4</text>
+  <g transform="translate(613 4) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><path d="m43 20 7 13 7-13zm0 60 7-13 7 13z" fill="#151515"/><text x="50" y="57" text-anchor="middle" fill="#151515" font-family="Arial,sans-serif" font-size="21">4.5m</text></g>
+  <text x="648" y="105">5</text>
+  <g transform="translate(37 136) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><text x="50" y="59" text-anchor="middle" fill="#151515" font-family="Arial,sans-serif" font-size="37">10</text><text x="50" y="73" text-anchor="middle" fill="#151515" font-family="Arial,sans-serif" font-size="12">TONNES</text></g>
+  <text x="72" y="237">6</text>
+  <g transform="translate(181 136) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><text x="50" y="64" text-anchor="middle" fill="#151515" font-family="Arial,sans-serif" font-size="36">60</text></g>
+  <text x="216" y="237">7</text>
+  <g transform="translate(325 136) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><path d="M22 47q-8-8-8 2t8 3l31 2 24 11V34L53 45z M32 49q0 13 20 11" fill="#151515"/><path d="M34 49v6h14v-4" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M23 13 77 87" fill="none" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="360" y="237">8</text>
+  <g transform="translate(469 136) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><g transform="translate(19 9) scale(.57)"><g stroke="#151515" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="63" r="9" fill="none"/><circle cx="72" cy="63" r="9" fill="none"/><path d="m27 63 13-14h18l-9 14zM58 49l11-13m3 27-10-28h-7M43 49l-7-8H23" fill="#151515"/></g></g><g transform="translate(20 34) scale(.57)"><g fill="none" stroke="#151515" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="66" r="10"/><circle cx="72" cy="66" r="10"/><path d="m24 66 15-27 15 27H24m30 0 10-22H37m35 22-9-32h7m-36 5h10"/></g></g><path d="M17 79 83 21" fill="none" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="504" y="237">9</text>
+  <g transform="translate(613 136) scale(.7)"><circle cx="50" cy="50" r="47" fill="#ed1624"/><rect x="14" y="44" width="72" height="12" fill="#fff"/></g>
+  <text x="648" y="237">10</text>
+  <g transform="translate(37 268) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><path d="M40 78V41q0-7 7-7h19" fill="none" stroke="#151515" stroke-width="8"/><path d="m61 27 17 7-17 7z" fill="#151515"/><path d="M17 79 83 21" fill="none" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="72" y="369">11</text>
+  <g transform="translate(181 268) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><g transform="translate(-5 0)" fill="#151515"><path d="m18 61 4-22h23l4 22z"/><path d="M24 43h19l2 7H22z" fill="#fff"/><rect x="17" y="56" width="5" height="10" rx="2"/><rect x="45" y="56" width="5" height="10" rx="2"/></g><g transform="translate(34 0)" fill="#151515"><path d="m18 61 4-22h23l4 22z"/><path d="M24 43h19l2 7H22z" fill="#fff"/><rect x="17" y="56" width="5" height="10" rx="2"/><rect x="45" y="56" width="5" height="10" rx="2"/></g><path d="M17 79 83 21" fill="none" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="216" y="369">12</text>
+  <g transform="translate(325 268) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><g fill="#151515"><path d="M16 58 21 40h16v12h44v12H16z"/><path d="M24 43h8v8h-10z" fill="#fff"/><circle cx="28" cy="66" r="5"/><circle cx="70" cy="66" r="5"/></g><path d="M17 79 83 21" fill="none" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="360" y="369">13</text>
+  <g transform="translate(469 268) scale(.7)"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#ed1624" stroke-width="8"/><g transform="translate(17 8) scale(.67)"><g fill="#151515"><path d="M16 58 21 40h16v12h44v12H16z"/><path d="M24 43h8v8h-10z" fill="#fff"/><circle cx="28" cy="66" r="5"/><circle cx="70" cy="66" r="5"/></g><circle cx="57" cy="66" r="5"/></g><g transform="translate(12 34) scale(.77)"><g fill="#151515"><path d="M16 58 21 40h16v12h44v12H16z"/><path d="M24 43h8v8h-10z" fill="#fff"/><circle cx="28" cy="66" r="5"/><circle cx="70" cy="66" r="5"/></g><circle cx="57" cy="66" r="5"/></g><path d="M17 79 83 21" fill="none" stroke="#ed1624" stroke-width="8"/></g>
+  <text x="504" y="369">14</text>
+  </g>
+</svg>

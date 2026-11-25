@@ -4,8 +4,8 @@ The handbook explicitly marks Part B as tested. The full course also reviews Par
 
 ### Part B · Tested topics
 
-- [ ] pp. 9–10 · Mandatory signs. [Lesson 1](lessons/01-mandatory-signs/lesson.md).
-- [ ] pp. 11–13 · Prohibitory signs.
+- [x] pp. 9–10 · Mandatory signs. [Lesson 1](lessons/01-mandatory-signs/lesson.md).
+- [ ] pp. 11–13 · Prohibitory signs. [Lesson 2](lessons/02-prohibitory-signs/lesson.md).
 - [ ] pp. 14–18 · Warning signs.
 - [ ] pp. 19–20 · Regulatory signs.
 - [ ] pp. 21–23 · Information signs.
