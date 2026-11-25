@@ -50,3 +50,10 @@ Use the numbered signs. Reply in the chat with your eleven choices and one sente
    - C. Sign 14.
 
 **Reasoning check.** Why can traffic force you to stop under sign 2, while you still cannot stop there to let a passenger out?
+
+## Follow-up
+
+Use signs 1 and 2 from the picture above. Answer each question in one or two sentences.
+
+1. **Sign 1.** Your passenger is 15 seconds away, still walking toward you. Can you pull over and wait with the engine running? When could you stop here for them?
+2. **Sign 2.** There’s no vehicle ahead of you, and someone is already walking across the zebra crossing ahead. What do you do, and why?
