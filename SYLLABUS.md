@@ -1,0 +1,44 @@
+# Singapore Basic Theory Test Syllabus
+
+The handbook explicitly marks Part B as tested. The full course also reviews Parts A and C. Page numbers refer to the printed handbook from 2 January 2026. Teach and check each listed subsection, including signs, markings, diagrams, exceptions, and thresholds on its pages. Mark an item complete after the learner has answered a check and corrected any misunderstandings. Revisit weak items in later mixed checks.
+
+### Part B · Tested topics
+
+- [ ] pp. 9–10 · Mandatory signs. [Lesson 1](lessons/01-mandatory-signs/lesson.md).
+- [ ] pp. 11–13 · Prohibitory signs.
+- [ ] pp. 14–18 · Warning signs.
+- [ ] pp. 19–20 · Regulatory signs.
+- [ ] pp. 21–23 · Information signs.
+- [ ] pp. 24–26 · Pedestrian crossing, tunnel, and pedal-cycle signs.
+- [ ] pp. 27–34 · Directional signs, EMAS, facility signs, and vehicle markings.
+- [ ] pp. 35–43 · Road markings, direction arrows, and merging arrows.
+- [ ] pp. 44–49 · Traffic lights, signals on the road, signals from police officers, and hand signals.
+- [ ] pp. 50–52 · Keeping left, lane discipline, overtaking, road-hogging, and speed limits.
+- [ ] pp. 52–56 · Junction priority, roundabouts, expressways, yellow boxes, and U-turns.
+- [ ] pp. 56–59 · Stopping and parking, restraints, lights, alcohol, light goods vehicles, height limits, and mobile devices.
+- [ ] pp. 60–62 · Moving off, mirrors and signals, driving along, tailgating, safe following distance, the three-second rule, stopping distance, and reversing.
+- [ ] pp. 62–70 · Pedestrians and cyclists, emergency vehicles, general and defensive driving, traffic-light junctions, and roadworthiness.
+- [ ] pp. 71–72 · Car exterior, dashboard, and controls.
+- [ ] pp. 73–77 · Work zones and signs, Friendly Streets, School Zones, Silver Zones, and tunnel driving.
+- [ ] pp. 78–79 · Autonomous vehicles on trial and electric motorcycles.
+
+### Parts A and C
+
+- [ ] pp. 3–8 · Licence and fitness requirements, licence classes, the testing sequence, provisional licences, validity, new drivers, DIPS, medical examinations, and official portals.
+- [ ] p. 80 onwards · URA and HDB parking, lane-use and variable message signs, tunnel emergencies, eco-driving, vehicle security, and the Motor Claims Framework.
+
+## Readiness checks
+
+Teach in short blocks with original multiple-choice and scenario questions. When recognition or spatial reasoning matters, use checked illustrations for both teaching and quiz questions. Provide text equivalents that describe what is visible without giving away the rule. Use visuals for signs, signals, road markings, police gestures, junction layouts, and other topics where a picture makes the rule easier to learn or apply. Ask for reasoning and flag guesses. Start each subsequent lesson with a short recall question once material is available for review. Recheck missed or guessed concepts in fresh wording after a delay, ideally on a later day. Use mixed quizzes regularly and schedule a cumulative check across Part B.
+
+The course readiness benchmark is full coverage, a cleared review queue, and at least 49/50 on each of six fresh, closed-book, 50-minute mocks across at least three days, with mocks from at least two sources. Use first attempts on fresh sets and track repeated questions and guesses. Use official practice sets for familiarisation and additional checks. Record mock results in the [study checkpoint](PROGRESS.md). Repeated mock scores support a readiness judgment. A personal 99% pass probability would require representative, calibrated data on actual test outcomes.
+
+## Sources
+
+- Course scope and sign illustrations. [Singapore Traffic Police Basic Theory of Driving handbook](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf)
+- Current editions and official learning resources. [SPF Online Learning Portal](https://www.police.gov.sg/knowledge-hub/traffic/traffic-matters/online-learning-portal)
+- Current rules and illustrated sign references. [LTA Driving Rules and Information](https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/road_safety_and_vehicle_rules/driving-rules.html), [Singapore Highway Code](https://sso.agc.gov.sg/SL/RTA1961-R11), [Road Traffic Rules](https://sso.agc.gov.sg/SL/RTA1961-R20), [Road Traffic (Traffic Signs) Rules](https://sso.agc.gov.sg/SL/RTA1961-R33)
+- Official practice sets and description of the 50-question, 50-minute test format. [Traffic Police practice](https://www.police.gov.sg/e-services/practise-driving-and-riding-theory-test), [SPF test format announcement](https://www.police.gov.sg/media-hub/news/2023/03/20230329_online_mock_theory_test)
+- Timing and question-style references. CDC publishes a 45/50 benchmark for its internal evaluation. [CDC Internal Evaluation](https://cdc.ladesk.com/266484-What-is-Internal-Evaluation--Is-Internal-Evaluation-Compulsory), [sgbtt mock](https://sgbtt.app/btt/), [GoBTT mock](https://www.gobtt.com/mock/btt/), [RiverMap visual practice examples](https://rivermaplearning.com/singapore-basic-theory-test/)
+
+Use the current Traffic Police handbook and official sources for rules. Check current legislation, LTA, or SPF for later changes before teaching time-sensitive details. Compare third-party practice answers against those sources.
