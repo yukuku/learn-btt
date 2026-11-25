@@ -11,6 +11,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | --- | --- | --- |
 | 1 · Mandatory and priority signs | [Lesson 1](lessons/01-mandatory-signs/lesson.md) | [Quiz 1](lessons/01-mandatory-signs/quiz.md) |
 | 2 · Prohibitory signs | [Lesson 2](lessons/02-prohibitory-signs/lesson.md) | [Quiz 2](lessons/02-prohibitory-signs/quiz.md) |
+| 3A · Warning signs and road layouts | [Lesson 3A](lessons/03a-warning-signs/lesson.md) | [Quiz 3A](lessons/03a-warning-signs/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
