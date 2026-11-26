@@ -6,8 +6,8 @@ The handbook explicitly marks Part B as tested. The full course also reviews Par
 
 - [x] pp. 9–10 · Mandatory signs. [Lesson 1](lessons/01-mandatory-signs/lesson.md).
 - [x] pp. 11–13 · Prohibitory signs. [Lesson 2](lessons/02-prohibitory-signs/lesson.md).
-- [ ] pp. 14–16 · Warning signs for bends, junctions, road layouts and advance notices. [Lesson 3A](lessons/03a-warning-signs/lesson.md).
-- [ ] pp. 17–18 · Other warning signs, breakdowns, crossings, and special zones. Lesson 3B is next.
+- [x] pp. 14–16 · Warning signs for bends, junctions, road layouts and advance notices. [Lesson 3A](lessons/03a-warning-signs/lesson.md).
+- [ ] pp. 17–18 · Other warning signs, breakdowns, crossings, and special zones. [Lesson 3B](lessons/03b-warning-signs/lesson.md).
 - [ ] pp. 19–20 · Regulatory signs.
 - [ ] pp. 21–23 · Information signs.
 - [ ] pp. 24–26 · Pedestrian crossing, tunnel, and pedal-cycle signs.
