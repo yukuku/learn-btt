@@ -105,3 +105,8 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 ## Reasoning check
 
 Ten riders in five pairs can occupy a group about as long as five riders in single file. Explain why the rules limit a cycling group's length and why the same ten riders need a different arrangement on a single-lane road.
+
+## Follow-up
+
+1. Two ordinary bicycles each have one working way to brake. Bike X has a handlebar lever that operates a rear brake. Bike Y has a brake that works by pedalling backwards and has no working handlebar brake. Which bicycle meets the minimum **handbrake** rule for road use? Explain briefly.
+2. Eight riders are travelling in pairs on a stretch where two abreast is allowed. Ahead, the road narrows to one lane in their direction. How should they arrange themselves, and how does the gap between groups help a driver approaching from behind?
