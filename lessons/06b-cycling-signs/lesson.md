@@ -44,6 +44,10 @@ When the bicycle crossing is uncontrolled, a rider who is on the crossing or sta
 
 Keeping the group short reduces the distance a motorist needs to pass it, while single file leaves more width on stretches where space is limited or a bus lane is operating. When forming separate groups, LTA guidance says to leave at least **30 m or two lamp posts** between groups. [Road Conduct Rules, rules 7–8](https://sso.agc.gov.sg/SL/276-R3) · [November 2026 amendment](https://sso.agc.gov.sg//SL-Supp/S830-2026/Published/20261112?DocDate=20261112) · [LTA Rules and Code of Conduct](https://www.lta.gov.sg/content/ltagov/en/getting_around/active_mobility/rules_and_public_education/rules_and_code_of_conduct.html)
 
+![Eight riders are paired where two abreast is allowed. On a road with one lane in their direction, they ride as a group of five and a group of three, both single file, with a gap and a car behind them.](single-file-groups.png)
+
+When eight riders reach a road with one lane in their direction, they can split into **five and three** or **four and four**. Each group rides single file. A safe gap can let a following driver overtake the nearer group, return between the groups with enough clearance, and wait for another safe chance to pass. [LTA road safety guide](https://www.lta.gov.sg/content/dam/ltagov/getting_around/active_mobility/rules_public_education/public_education_programmes/pdf/road_safety_guide.pdf)
+
 **Check yourself.** Nine riders form four pairs plus one single. How many positions long is the group? What changes when they reach a single-lane road?
 
 ## 4. Check the rider, bicycle and route
@@ -72,5 +76,7 @@ A **PAB** must be an LTA type-approved model, sealed and registered, with its re
 - **4.** The passenger must be at least 16. At 8 pm on a road, the PAB needs a white front light and a red rear light or red rear reflector.
 
 </details>
+
+When you leave your bicycle unattended, use a strong lock such as a U-lock, even for a short stop. [Traffic Police bicycle security advisory, printed p. 27](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=28)
 
 Take [Quiz 6B](quiz.md) when you can explain the checks. [Artwork sources](../../SIGN-SOURCES.md)

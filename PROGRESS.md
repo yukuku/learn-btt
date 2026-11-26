@@ -18,9 +18,9 @@ Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. 
 
 [Lesson 6A · Pedestrian crossings and tunnel signs](lessons/06a-crossings-tunnels/lesson.md) is complete. [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md) scored **14/14** (B C A B C A B? C A B C A B C). Q7 was correct with a guess. The learner correctly explained that a flashing green man is for people already crossing to finish and someone at the kerb should wait. Both mixed-recall items were correct.
 
-[Lesson 6B · Cycling signs and road rules](lessons/06b-cycling-signs/lesson.md) has been taught. [Quiz 6B](lessons/06b-cycling-signs/quiz.md) scored **15/16** (B A C C B A C B B C B A B C C A), with no guesses marked. Q9 was the only miss. For the minimum handbrake requirement, one working handlebar-operated brake is sufficient and may act on the rear wheel. The tunnel-entry recall in Q15 was correct. The learner identified that a shorter cycling group creates passing opportunities. Feedback clarified that the limit helps motorists coming from behind overtake, and that a single lane in the riders' direction calls for single-file groups of at most five.
+[Lesson 6B · Cycling signs and road rules](lessons/06b-cycling-signs/lesson.md) is complete. [Quiz 6B](lessons/06b-cycling-signs/quiz.md) scored **15/16** (B A C C B A C B B C B A B C C A), with no guesses marked. Q9 was the only miss. The learner correctly chose Bike X and explained that a back-pedal brake does not meet the ordinary bicycle's handbrake requirement. The learner initially kept the eight riders paired, then corrected the formation to two single-file groups. The lesson now illustrates a split of five and three and how the gap can help a following motorist pass in stages. Tunnel-entry recall was correct.
 
-Resume with the two [Quiz 6B follow-up questions](lessons/06b-cycling-signs/quiz.md#follow-up). Check the distinction between a handbrake and a back-pedal brake, and check that the learner breaks eight riders into compliant single-file groups and can explain why the gap helps. Once these are correct, mark printed p. 26 complete and teach directional signs on pp. 27–28. Then cover EMAS, facility signs and vehicle markings.
+[Lesson 7A · Directional signs](lessons/07a-directional-signs/lesson.md) covers printed pages 27–28. Resume with [Quiz 7A](lessons/07a-directional-signs/quiz.md). Ask for 12 letters, guesses marked with `?`, and the short reasoning check on preparing for an exit. Q12 rechecks the practical purpose of the gap between cycling groups. After grading and clearing any misunderstandings, mark pp. 27–28 complete and move to the Expressway Monitoring and Advisory System (EMAS) signs on pp. 29–33, followed by facility signs and vehicle markings on p. 34.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -36,12 +36,12 @@ After each study exchange, update this file with the result, open review items, 
 | 26 Nov 2026 | [Quiz 5A](lessons/05a-information-signs/quiz.md) · Information signs and bus priority | Multiple choice 14/14. Q2 correct with a guess. Bus Give-Way Box reasoning and steep-descent recall correct. |
 | 26 Nov 2026 | [Quiz 5B](lessons/05b-information-signs/quiz.md) · Other information signs | Multiple choice 13/13. No guesses marked. Junction reasoning and both mixed recall items correct. |
 | 26 Nov 2026 | [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md) · Pedestrian crossings and tunnel signs | Multiple choice 14/14. Q7 correct with a guess. Flashing-green reasoning and both mixed-recall items correct. |
-| 26 Nov 2026 | [Quiz 6B](lessons/06b-cycling-signs/quiz.md) · Cycling signs and road rules | Multiple choice 15/16. Q9 missed. Tunnel-entry recall correct. Group-length reasoning partly correct. Follow-up pending. |
+| 26 Nov 2026 | [Quiz 6B](lessons/06b-cycling-signs/quiz.md) · Cycling signs and road rules | Multiple choice 15/16. Q9 missed. Tunnel-entry recall correct. Handbrake and single-file formation corrected. Overtaking rationale queued for review. |
 
 ## Review queue
 
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
-- Cycling equipment and formation · Check the single working handbrake requirement and single-file group splits in the Quiz 6B follow-up.
+- Cycling groups · The learner corrected the single-file formation. Quiz 7A Q12 rechecks how a following driver can use a safe gap between groups.
 - Tunnel-entry limits · Quiz 6B Q15 correctly rechecked the Quiz 6A guess. Include entry restrictions and lane signals in a later cumulative review.
 - One-way traffic and Ahead Only · Quiz 5B Q13 and Quiz 6A Q14 correctly checked both signs. Include the distinction in later cumulative review.
 

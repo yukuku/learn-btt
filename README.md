@@ -18,6 +18,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 5B · Expressways, zone endings and other information signs | [Lesson 5B](lessons/05b-information-signs/lesson.md) | [Quiz 5B](lessons/05b-information-signs/quiz.md) |
 | 6A · Pedestrian crossings and tunnel signs | [Lesson 6A](lessons/06a-crossings-tunnels/lesson.md) | [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md) |
 | 6B · Cycling signs and road rules | [Lesson 6B](lessons/06b-cycling-signs/lesson.md) | [Quiz 6B](lessons/06b-cycling-signs/quiz.md) |
+| 7A · Directional signs | [Lesson 7A](lessons/07a-directional-signs/lesson.md) | [Quiz 7A](lessons/07a-directional-signs/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
