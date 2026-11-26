@@ -50,7 +50,7 @@ The source pages for the two railway signs describe historical designs. Both pic
 
 ## Traffic Police handbook crops
 
-The additional Lesson 5A charts and the Lesson 5B, 6A, 6B and 7A sign charts use sign-only crops of the original figures from *Basic Theory of Driving*. The charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
+The additional Lesson 5A charts and the Lesson 5B through 7B sign charts use sign-only crops of the original figures from *Basic Theory of Driving*. The charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
 
 - Bus terminus, bus stop, taxi stop, taxi stand and timed bus-lane signs. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
 - Three turning lanes ahead, four waiting lanes ahead, and exclusive and shared left-turn lanes. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
@@ -59,3 +59,4 @@ The additional Lesson 5A charts and the Lesson 5B, 6A, 6B and 7A sign charts use
 - Tunnel entrance signs and overhead lane-use signals. [Handbook, printed p. 25](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=26)
 - Pedal-cycle entry, riding, parking, crossing and warning signs. [Handbook, printed p. 26](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=27)
 - Advance, confirmation, intermediate and gantry directional signs and the additional road-name panel. [Handbook, printed p. 27](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=28) · [Handbook, printed p. 28](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=29)
+- Travel Time Display, Traffic Information Display and Traffic Sign Display examples. [Handbook, printed p. 29](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=30) · [Handbook, printed p. 30](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=31) · [Handbook, printed p. 31](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=32)

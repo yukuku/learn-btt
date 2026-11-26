@@ -13,8 +13,10 @@ The handbook explicitly marks Part B as tested. The full course also reviews Par
 - [x] p. 23 · Expressways, zone endings and other information signs. [Lesson 5B](lessons/05b-information-signs/lesson.md).
 - [x] pp. 24–25 · Pedestrian crossing and tunnel signs. [Lesson 6A](lessons/06a-crossings-tunnels/lesson.md).
 - [x] p. 26 · Pedal-cycle signs and cycling rules. [Lesson 6B](lessons/06b-cycling-signs/lesson.md).
-- [ ] pp. 27–28 · Directional signs. [Lesson 7A](lessons/07a-directional-signs/lesson.md).
-- [ ] pp. 29–34 · EMAS, facility signs, and vehicle markings.
+- [x] pp. 27–28 · Directional signs. [Lesson 7A](lessons/07a-directional-signs/lesson.md).
+- [ ] pp. 29–31 · EMAS display types and route diagrams. [Lesson 7B](lessons/07b-emas-displays/lesson.md).
+- [ ] pp. 32–33 · EMAS symbols and abbreviations. Lesson 7C.
+- [ ] p. 34 · Facility signs and vehicle markings.
 - [ ] pp. 35–43 · Road markings, direction arrows, and merging arrows.
 - [ ] pp. 44–49 · Traffic lights, signals on the road, signals from police officers, and hand signals.
 - [ ] pp. 50–52 · Keeping left, lane discipline, overtaking, road-hogging, and speed limits.

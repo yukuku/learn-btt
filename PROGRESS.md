@@ -20,7 +20,9 @@ Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. 
 
 [Lesson 6B · Cycling signs and road rules](lessons/06b-cycling-signs/lesson.md) is complete. [Quiz 6B](lessons/06b-cycling-signs/quiz.md) scored **15/16** (B A C C B A C B B C B A B C C A), with no guesses marked. Q9 was the only miss. The learner correctly chose Bike X and explained that a back-pedal brake does not meet the ordinary bicycle's handbrake requirement. The learner initially kept the eight riders paired, then corrected the formation to two single-file groups. The lesson now illustrates a split of five and three and how the gap can help a following motorist pass in stages. Tunnel-entry recall was correct.
 
-[Lesson 7A · Directional signs](lessons/07a-directional-signs/lesson.md) covers printed pages 27–28. Resume with [Quiz 7A](lessons/07a-directional-signs/quiz.md). Ask for 12 letters, guesses marked with `?`, and the short reasoning check on preparing for an exit. Q12 rechecks the practical purpose of the gap between cycling groups. After grading and clearing any misunderstandings, mark pp. 27–28 complete and move to the Expressway Monitoring and Advisory System (EMAS) signs on pp. 29–33, followed by facility signs and vehicle markings on p. 34.
+[Lesson 7A · Directional signs](lessons/07a-directional-signs/lesson.md) is complete. [Quiz 7A](lessons/07a-directional-signs/quiz.md) scored **12/12** (B C A C B A C B A A C B), with no guesses marked. At Q9 the learner asked whether the left arrow required a left turn. Feedback clarified that the arrow indicates the route for the chosen destination, while lane markings, regulatory signs and signals control movements. The learner correctly explained choosing a lane early and following the allowed movement before rerouting if the exit cannot be reached safely. Q12 correctly applied the gap between cycling groups to overtaking in stages.
+
+[Lesson 7B · Reading EMAS displays](lessons/07b-emas-displays/lesson.md) covers all three display types on printed pp. 29–31. Resume with [Quiz 7B](lessons/07b-emas-displays/quiz.md). Ask for 13 letters, guesses marked with `?`, and the explanation of a main-route closure versus an exit closure. Q13 checks the directional arrow question from Quiz 7A. After grading and clearing misunderstandings, mark pp. 29–31 complete. Then teach individual EMAS symbols and common abbreviations on pp. 32–33, followed by facility signs and vehicle markings on p. 34.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -37,11 +39,13 @@ After each study exchange, update this file with the result, open review items, 
 | 26 Nov 2026 | [Quiz 5B](lessons/05b-information-signs/quiz.md) · Other information signs | Multiple choice 13/13. No guesses marked. Junction reasoning and both mixed recall items correct. |
 | 26 Nov 2026 | [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md) · Pedestrian crossings and tunnel signs | Multiple choice 14/14. Q7 correct with a guess. Flashing-green reasoning and both mixed-recall items correct. |
 | 26 Nov 2026 | [Quiz 6B](lessons/06b-cycling-signs/quiz.md) · Cycling signs and road rules | Multiple choice 15/16. Q9 missed. Tunnel-entry recall correct. Handbrake and single-file formation corrected. Overtaking rationale queued for review. |
+| 26 Nov 2026 | [Quiz 7A](lessons/07a-directional-signs/quiz.md) · Directional signs | Multiple choice 12/12. Q9 route guidance clarified. Reasoning and cycling-gap recall correct. |
 
 ## Review queue
 
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
-- Cycling groups · The learner corrected the single-file formation. Quiz 7A Q12 rechecks how a following driver can use a safe gap between groups.
+- Cycling groups · Quiz 7A Q12 correctly explained how to pass in stages using the gap when safe. Include in later cumulative review.
+- Directional arrows · Clarified in Quiz 7A Q9 that the arrow gives the route to the named destination. Quiz 7B Q13 rechecks that distinction.
 - Tunnel-entry limits · Quiz 6B Q15 correctly rechecked the Quiz 6A guess. Include entry restrictions and lane signals in a later cumulative review.
 - One-way traffic and Ahead Only · Quiz 5B Q13 and Quiz 6A Q14 correctly checked both signs. Include the distinction in later cumulative review.
 
