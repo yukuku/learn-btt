@@ -78,4 +78,8 @@ Use the last two rows of the official page for **signs 17–19**. Sign 17 is the
 
 **Reasoning check.** Why does selecting a lower gear before a steep descent help you control the vehicle’s speed?
 
+## Follow-up
+
+Think of the descent shown by sign 7. You’re descending in a suitable lower gear and lift off the accelerator. A passenger suggests shifting into neutral. What would happen to engine braking and how would that affect your use of the foot brake?
+
 [Sign artwork sources and credits](../../SIGN-SOURCES.md)
