@@ -11,8 +11,8 @@ The handbook explicitly marks Part B as tested. The full course also reviews Par
 - [x] pp. 19–20 · Regulatory signs. [Lesson 4](lessons/04-regulatory-signs/lesson.md).
 - [x] pp. 21–22 · Information signs for road layouts, facilities, lanes, and bus priority. [Lesson 5A](lessons/05a-information-signs/lesson.md).
 - [x] p. 23 · Expressways, zone endings and other information signs. [Lesson 5B](lessons/05b-information-signs/lesson.md).
-- [ ] pp. 24–25 · Pedestrian crossing and tunnel signs. [Lesson 6A](lessons/06a-crossings-tunnels/lesson.md).
-- [ ] p. 26 · Pedal-cycle signs and cycling rules. Lesson 6B.
+- [x] pp. 24–25 · Pedestrian crossing and tunnel signs. [Lesson 6A](lessons/06a-crossings-tunnels/lesson.md).
+- [ ] p. 26 · Pedal-cycle signs and cycling rules. [Lesson 6B](lessons/06b-cycling-signs/lesson.md).
 - [ ] pp. 27–34 · Directional signs, EMAS, facility signs, and vehicle markings.
 - [ ] pp. 35–43 · Road markings, direction arrows, and merging arrows.
 - [ ] pp. 44–49 · Traffic lights, signals on the road, signals from police officers, and hand signals.

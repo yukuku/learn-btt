@@ -16,7 +16,9 @@ Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. 
 
 [Lesson 5B · Expressways, zone endings and other information signs](lessons/05b-information-signs/lesson.md) is complete. [Quiz 5B](lessons/05b-information-signs/quiz.md) scored **13/13** (C A B C A C B A C B C A B), with no guesses marked. The learner correctly explained checking traffic from all directions and yielding to the right when an intersection is uncontrolled. The bus-stop clearance and one-way sign recall questions were both correct.
 
-[Lesson 6A · Pedestrian crossings and tunnel signs](lessons/06a-crossings-tunnels/lesson.md) covers printed pages 24–25 and has inline figures and self-checks. Resume with [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md). Ask for 14 letters, guesses marked with `?`, and the short explanation of the flashing green man. Q13 rechecks junction priority when the signals are off. Q14 rechecks the circular Ahead Only sign. After grading and clearing misunderstandings, mark printed pp. 24–25 complete and cover pedal-cycle signs and riding rules on p. 26 in Lesson 6B.
+[Lesson 6A · Pedestrian crossings and tunnel signs](lessons/06a-crossings-tunnels/lesson.md) is complete. [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md) scored **14/14** (B C A B C A B? C A B C A B C). Q7 was correct with a guess. The learner correctly explained that a flashing green man is for people already crossing to finish and someone at the kerb should wait. Both mixed-recall items were correct.
+
+[Lesson 6B · Cycling signs and road rules](lessons/06b-cycling-signs/lesson.md) covers all seven signs and the road-safety material on printed page 26. Resume with [Quiz 6B](lessons/06b-cycling-signs/quiz.md). Ask for 16 letters, guesses marked with `?`, and the explanation of cycling group length and single file. Q15 rechecks the tunnel-entry guess from Quiz 6A. After grading and clearing any misunderstandings, mark p. 26 complete and move to directional signs on printed pp. 27–28, followed by EMAS, facility signs and vehicle markings.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -31,11 +33,13 @@ After each study exchange, update this file with the result, open review items, 
 | 26 Nov 2026 | [Quiz 4](lessons/04-regulatory-signs/quiz.md) · Regulatory signs | Multiple choice 12/13. Q8 missed. Merging reasoning and No Stopping recall correct. One-way follow-up correct. |
 | 26 Nov 2026 | [Quiz 5A](lessons/05a-information-signs/quiz.md) · Information signs and bus priority | Multiple choice 14/14. Q2 correct with a guess. Bus Give-Way Box reasoning and steep-descent recall correct. |
 | 26 Nov 2026 | [Quiz 5B](lessons/05b-information-signs/quiz.md) · Other information signs | Multiple choice 13/13. No guesses marked. Junction reasoning and both mixed recall items correct. |
+| 26 Nov 2026 | [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md) · Pedestrian crossings and tunnel signs | Multiple choice 14/14. Q7 correct with a guess. Flashing-green reasoning and both mixed-recall items correct. |
 
 ## Review queue
 
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
-- One-way traffic and Ahead Only · Quiz 5B Q13 correctly distinguished the rectangular one-way sign from the permitted movements in a lane. Quiz 6A Q14 checks the circular Ahead Only sign.
+- Tunnel-entry limits · Quiz 6A Q7 was correct with a guess. Quiz 6B Q15 retests why a green lane arrow does not override the dangerous-goods entry restriction.
+- One-way traffic and Ahead Only · Quiz 5B Q13 and Quiz 6A Q14 correctly checked both signs. Include the distinction in later cumulative review.
 
 ## Mock results
 
