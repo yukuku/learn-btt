@@ -17,6 +17,10 @@ Lesson 4 covers the signs grouped under **Regulatory Signs** on printed pages 19
 
 [Traffic Police handbook, printed p. 19](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=20) · [LTA sign guide](https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/road_safety_and_vehicle_rules/driving-rules.html) · [Highway Code, para. 59](https://sso.agc.gov.sg/SL/RTA1961-R11?ProvIds=pr59-)
 
+### When no sign is posted
+
+The keep-left rule applies even without this sign. Rule 5 of the Road Traffic Rules requires slow-moving vehicles to stay as far left as practicable and requires drivers to avoid obstructing faster-moving traffic. Under the Highway Code, on a three-lane carriageway you may use the centre lane when the left lane is occupied by slower vehicles. Use the outer right through lane to overtake and move left again when safe. Use the appropriate marked lane for a permitted right turn or U-turn. [Road Traffic Rules, rules 5 and 7](https://sso.agc.gov.sg/SL/RTA1961-R20?DocDate=20251230&ValidDate=20260101) · [Highway Code, paras. 50 and 59](https://sso.agc.gov.sg/SL/RTA1961-R11?ProvIds=P1IV-) · [Basic Theory handbook, printed p. 52](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=53)
+
 ## Direction of travel and roadside markers
 
 ![Detour pointing right, a blue upright one-way arrow, black-and-white chevrons, a reference to the handbook barrier figure, a sideways arrow with ONE WAY, and a series of black chevrons on yellow.](direction-signs.png)
