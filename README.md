@@ -15,6 +15,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 3B · Warning signs and special zones | [Lesson 3B](lessons/03b-warning-signs/lesson.md) | [Quiz 3B](lessons/03b-warning-signs/quiz.md) |
 | 4 · Regulatory signs | [Lesson 4](lessons/04-regulatory-signs/lesson.md) | [Quiz 4](lessons/04-regulatory-signs/quiz.md) |
 | 5A · Information signs and bus priority | [Lesson 5A](lessons/05a-information-signs/lesson.md) | [Quiz 5A](lessons/05a-information-signs/quiz.md) |
+| 5B · Expressways, zone endings and other information signs | [Lesson 5B](lessons/05b-information-signs/lesson.md) | [Quiz 5B](lessons/05b-information-signs/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 

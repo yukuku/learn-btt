@@ -9,8 +9,8 @@ The handbook explicitly marks Part B as tested. The full course also reviews Par
 - [x] pp. 14–16 · Warning signs for bends, junctions, road layouts and advance notices. [Lesson 3A](lessons/03a-warning-signs/lesson.md).
 - [x] pp. 17–18 · Other warning signs, breakdowns, crossings, and special zones. [Lesson 3B](lessons/03b-warning-signs/lesson.md).
 - [x] pp. 19–20 · Regulatory signs. [Lesson 4](lessons/04-regulatory-signs/lesson.md).
-- [ ] pp. 21–22 · Information signs for road layouts, facilities, lanes, and bus priority. [Lesson 5A](lessons/05a-information-signs/lesson.md).
-- [ ] p. 23 · Remaining information signs. Lesson 5B.
+- [x] pp. 21–22 · Information signs for road layouts, facilities, lanes, and bus priority. [Lesson 5A](lessons/05a-information-signs/lesson.md).
+- [ ] p. 23 · Expressways, zone endings and other information signs. [Lesson 5B](lessons/05b-information-signs/lesson.md).
 - [ ] pp. 24–26 · Pedestrian crossing, tunnel, and pedal-cycle signs.
 - [ ] pp. 27–34 · Directional signs, EMAS, facility signs, and vehicle markings.
 - [ ] pp. 35–43 · Road markings, direction arrows, and merging arrows.
