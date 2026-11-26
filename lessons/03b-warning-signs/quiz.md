@@ -6,6 +6,8 @@ Reply in the chat with 15 letters and the reasoning answer. Mark guesses with a 
 
 ![1 hollow red triangle. 2 car with a curved skid trail. 3 fence or gate. 4 steam train. 5 two bumps above the base. 6 one rounded bump. 7 car descending a slope. 8 vehicle going off an edge toward waves.](quiz-road.png)
 
+For sign 1, look at the upper-left triangle on the source page. [Official handbook, printed p. 17](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=18)
+
 1. When using sign 1 to warn approaching drivers of the breakdown shown in the handbook, where should it go?
    - A. At least 10 m behind the vehicle.
    - B. At least 20 m behind the vehicle.
@@ -33,7 +35,9 @@ Reply in the chat with 15 letters and the reasoning answer. Mark guesses with a 
 
 ## Other hazards, special zones and mixed recall
 
-![9 horse silhouette. 10 aeroplane silhouette. 11 two children. 12 sign with older pedestrians and Elderly People text. 13 an adult and child walking. 14 Raised Zebra Crossing panel. 15 inverted U with the arrowhead pointing down. 16 U with the arrowhead pointing up. 17 Friendly Streets and 40. 18 School Zone and 40. 19 Silver Zone Slow Down and 30. 20 red octagon with STOP. 21 blue circle with one red diagonal slash.](quiz-other.png)
+![9 horse silhouette. 10 aeroplane silhouette. 11 two children. 12 sign with older pedestrians and Elderly People text. 13 an adult and child walking. 14 Raised Zebra Crossing panel. 15 inverted U with the arrowhead pointing down. 16 U with the arrowhead pointing up. 20 red octagon with STOP. 21 blue circle with one red diagonal slash.](quiz-other.png)
+
+Use the last two rows of the official page for **signs 17–19**. Sign 17 is the gateway in the third row on the right. Sign 18 is the 40 panel at lower left. Sign 19 is the 30 panel in the lower-right group. [Official handbook, printed p. 18](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=19)
 
 7. What should you prepare for at signs 9 and 10 respectively?
    - A. Low-flying aircraft and animals crossing.
@@ -73,3 +77,5 @@ Reply in the chat with 15 letters and the reasoning answer. Mark guesses with a 
    - C. Keep driving because every voluntary stop is prohibited.
 
 **Reasoning check.** Why does selecting a lower gear before a steep descent help you control the vehicle’s speed?
+
+[Sign artwork sources and credits](../../SIGN-SOURCES.md)

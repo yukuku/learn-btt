@@ -43,3 +43,5 @@ The direction of the arrows tells you where the conflict is. An up-and-down pair
 ## Practice
 
 Take [Quiz 3A](quiz.md) in the chat. Mark any guesses so they can be checked again.
+
+[Sign artwork sources and credits](../../SIGN-SOURCES.md)

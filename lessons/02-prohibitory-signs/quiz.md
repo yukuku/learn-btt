@@ -57,3 +57,5 @@ Use signs 1 and 2 from the picture above. Answer each question in one or two sen
 
 1. **Sign 1.** Your passenger is 15 seconds away, still walking toward you. Can you pull over and wait with the engine running? When could you stop here for them?
 2. **Sign 2.** There’s no vehicle ahead of you, and someone is already walking across the zebra crossing ahead. What do you do, and why?
+
+[Sign artwork sources and credits](../../SIGN-SOURCES.md)

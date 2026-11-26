@@ -4,7 +4,7 @@ Lesson 3B covers the rest of the warning signs on printed pages 17–18. Match t
 
 ## Breakdowns, rail crossings and road conditions
 
-![Hollow breakdown triangle, slippery road, gated and ungated level crossings, uneven road, road hump, uphill and downhill slopes, and road ending at water.](road-conditions.png)
+![Slippery road, gated and ungated level crossings, uneven road, road hump, uphill and downhill slopes, and road ending at water.](road-conditions.png)
 
 - **Vehicle breakdown.** The hollow red triangle warns of a disabled vehicle. In the handbook’s breakdown example, the triangle is placed **at least 20 m behind the vehicle** so approaching drivers can react early. Rule 33 sets this requirement for broken-down or disabled heavy motor vehicles standing on a road. [Traffic Police handbook](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=18) · [Road Traffic Rules, rule 33](https://sso.agc.gov.sg/SL/RTA1961-R20?ProvIds=pr33-)
 - **Slippery road.** The skidding car warns that tyres may have less grip. Slow down and steer, accelerate and brake smoothly.
@@ -33,7 +33,7 @@ Lesson 3B covers the rest of the warning signs on printed pages 17–18. Match t
 
 ## Friendly Streets, School Zones and Silver Zones
 
-![Friendly Streets sign with 40, a School Zone sign with 40, a School Zone advisory sign, a Silver Zone advisory sign, and Silver Zone signs with 30 and 40.](special-zones.png)
+See the original gateway panels in the last two rows of the page. The Friendly Streets panel is above the School and Silver Zone signs. [Original zone signs, printed p. 18](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=19)
 
 | Sign | What to do and why |
 | --- | --- |
@@ -47,3 +47,5 @@ The speed limit is a maximum. Slow further when your view or stopping space call
 ## Practice
 
 Take [Quiz 3B](quiz.md). It includes two questions from earlier lessons.
+
+[Sign artwork sources and credits](../../SIGN-SOURCES.md)

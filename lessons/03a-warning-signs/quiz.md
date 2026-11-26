@@ -58,3 +58,5 @@ Use the numbered pictures. Reply in the chat with 13 letters and your reasoning 
    - C. A lane closed on the left.
 
 **Reasoning check.** At signs 4 and 5, the arrows point in opposite directions. Explain in one or two sentences where you would look for conflicting traffic at each sign.
+
+[Sign artwork sources and credits](../../SIGN-SOURCES.md)

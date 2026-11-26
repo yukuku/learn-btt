@@ -35,3 +35,5 @@ The numbers in height, width and weight signs can vary by site. The handbook men
 The symbol tells you what to check. The lorry restriction is based on vehicle type. The multi-axle restriction is based on axle count. [Handbook illustrations](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=12) · [Schedule to the Traffic Signs Rules](https://sso.agc.gov.sg/SL/RTA1961-R33?ProvIds=Sc-)
 
 Take [Quiz 2](quiz.md) and reply in the chat.
+
+[Sign artwork sources and credits](../../SIGN-SOURCES.md)
