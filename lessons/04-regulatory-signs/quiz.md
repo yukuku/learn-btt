@@ -68,4 +68,14 @@ For sign 10, use the striped figure in the left column below the white chevron b
 
 **Reasoning check.** At sign 5, why does leaving a gap before the lanes converge help the drivers in both streams?
 
+## Follow-up
+
+You approach a junction on the road shown by sign 8. Your lane has a combined straight-or-right arrow. The road to the right is two-way, and there’s no other restriction on the turn. Which statement is correct?
+
+- A. You may turn right from this lane when it is safe and you have given way as required.
+- B. You may turn right here only from a lane marked for right turns alone.
+- C. You may turn right from this lane only if the street you’re entering is also one-way.
+
+Give your choice and explain what sign 8 controls.
+
 [Sign artwork sources and credits](../../SIGN-SOURCES.md)
