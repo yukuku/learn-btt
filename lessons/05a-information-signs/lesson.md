@@ -16,7 +16,9 @@ This lesson covers printed pages 21–22 of the Traffic Police handbook. Lesson 
 
 ## 2. Identify who can use the facility
 
-Open printed page 21 for the original pictures. The blue bus terminus sign is at the top right. The middle row shows the bus stop, taxi stop and taxi stand. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
+![Bus and taxi signs in two rows. Top left is a blue Bus Terminus panel, and top right is a bus silhouette in a white oval. Bottom left is the round yellow Taxi Stop sign. Bottom right is a blue Taxi Stand for 6 Taxis Only panel.](bus-and-taxi-facilities.png)
+
+[Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
 
 | What you see | What it means | Why it matters |
 | --- | --- | --- |
@@ -30,7 +32,9 @@ A bus **stop** and a bus **lane** have separate restrictions. When a timed bus l
 
 ## 3. Read the bus lane marking and the clock
 
-The two bus-lane signs in the bottom row of printed page 21 show different operating hours. Use the road marking to identify the lane, then read the sign. The current LTA guidance also lists a bus-only category. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22) · [LTA Bus Priority Schemes](https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/public_transport_system/bus/bus_priority_schemes.html)
+![Two blue Bus Lane signs. The left sign shows weekday morning and evening hours. The right sign shows a single range from 7:30 am to 11 pm, Monday through Saturday. Both signs exclude public holidays.](bus-lane-signs.png)
+
+Use the road marking to identify the lane, then read the operating hours on the sign. The current LTA guidance also lists a bus-only category. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22) · [LTA Bus Priority Schemes](https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/public_transport_system/bus/bus_priority_schemes.html)
 
 | Type | Marking or sign to look for | When the restriction applies |
 | --- | --- | --- |
@@ -49,13 +53,15 @@ For an ordinary car, stay outside the continuous section of a timed bus lane whi
 - **U-turn facility ahead.** The blue curved arrow marks a permitted U-turn facility. Use the designated opening **after** the sign and wait for a safe gap. A gap in the divider alone gives you no permission.
 - **U-turn with a weight plate.** At the pictured facility, use the vehicle's **unladen weight**. “Not exceeding 2,500 kg” includes exactly 2,500 kg. Check the plate at the actual location for its limit. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23) · [Road Traffic Rules, rule 13](https://sso.agc.gov.sg/SL/RTA1961-R20?ProvIds=pr13-)
 
-Look down the right-hand column of printed page 22 for these three lane diagrams. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
+![Three blue lane signs. The left sign shows two straight arrows and three right-turn arrows. The centre sign reads Four Waiting Lanes Ahead beside four arrows. The right sign shows a left-only arrow beside a combined straight-or-left arrow.](turning-lane-signs.png)
+
+[Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
 
 | Sign | What to do |
 | --- | --- |
-| **Three turning lanes ahead** (top) | Read the arrows for each lane. Signal and filter into a lane for your turn while there is space and the markings permit it. |
-| **Four waiting lanes ahead** (middle) | Vehicles waiting to turn can use any of the four waiting lanes shown, subject to directions and markings. Stop for pedestrians who are crossing before continuing your turn. |
-| **Exclusive left turn and shared left turn lane ahead** (bottom) | A left-only arrow reserves its lane for left turns. The shared lane has both a straight and left arrow. If continuing straight, use the shared lane in this illustration. Signal and filter early. |
+| **Three turning lanes ahead** (left) | Read the arrows for each lane. Signal and filter into a lane for your turn while there is space and the markings permit it. |
+| **Four waiting lanes ahead** (centre) | Vehicles waiting to turn can use any of the four waiting lanes shown, subject to directions and markings. Stop for pedestrians who are crossing before continuing your turn. |
+| **Exclusive left turn and shared left turn lane ahead** (right) | A left-only arrow reserves its lane for left turns. The shared lane has both a straight and left arrow. If continuing straight, use the shared lane in this illustration. Signal and filter early. |
 
 Deciding early gives you space to change lanes without cutting across traffic. If you miss the safe chance to get into the lane you need, follow the permitted movement in your lane and reroute.
 
@@ -63,7 +69,7 @@ Deciding early gives you space to change lanes without cutting across traffic. I
 
 ## 5. Give an exiting bus room
 
-Both blue signs in the picture ask you to look for a bus leaving the bay. The small give-way triangle on the **Bus Priority Box** sign is the useful visual cue for what follows.
+Both bus-exiting signs pictured beside the U-turn sign ask you to look for a bus leaving the bay. The small give-way triangle on the **Bus Priority Box** sign is the useful visual cue for what follows.
 
 - **Give Way to Buses Exiting.** Slow down and give way to buses exiting the bus bay.
 - **Bus Priority Box (Mandatory Give-Way to Buses).** Slow at the first painted give-way triangle and look at the bus bay. If a bus is entering the box from the bay, or is waiting to enter and indicating that intention, **stop before the Bus Give-Way Line** and give way. Keep the yellow box clear so the bus has room to swing out. An empty box can still be space that the bus is about to use. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23) · [Road Traffic Rules, rule 26A](https://sso.agc.gov.sg/SL/RTA1961-R20?ProvIds=pr26A-)

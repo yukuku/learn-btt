@@ -47,3 +47,10 @@ The source pages for the two railway signs describe historical designs. Both pic
 | U-turn unladen weight plate | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Informatory_-_Vehicles_not_exceeding_2500kg_in_unladen_weight.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | Bus Priority Box | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Informatory_-_Mandatory_give_way_to_buses.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | Give Way to Buses Exiting | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Informatory_-_Courtesy_give_way_to_buses.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+
+## Traffic Police handbook crops
+
+The three additional Lesson 5A charts use sign-only crops of the original figures from *Basic Theory of Driving*. The charts add labels below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
+
+- Bus terminus, bus stop, taxi stop, taxi stand and timed bus-lane signs. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
+- Three turning lanes ahead, four waiting lanes ahead, and exclusive and shared left-turn lanes. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
