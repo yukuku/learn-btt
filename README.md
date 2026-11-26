@@ -13,6 +13,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 2 · Prohibitory signs | [Lesson 2](lessons/02-prohibitory-signs/lesson.md) | [Quiz 2](lessons/02-prohibitory-signs/quiz.md) |
 | 3A · Warning signs and road layouts | [Lesson 3A](lessons/03a-warning-signs/lesson.md) | [Quiz 3A](lessons/03a-warning-signs/quiz.md) |
 | 3B · Warning signs and special zones | [Lesson 3B](lessons/03b-warning-signs/lesson.md) | [Quiz 3B](lessons/03b-warning-signs/quiz.md) |
+| 4 · Regulatory signs | [Lesson 4](lessons/04-regulatory-signs/lesson.md) | [Quiz 4](lessons/04-regulatory-signs/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 

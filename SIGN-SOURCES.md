@@ -1,6 +1,6 @@
 # Sign Image Sources
 
-The sign artwork below comes from Land Transport Authority standard drawings published on Wikimedia Commons. The illustrations were resized and assembled into study charts. On some drawings the surrounding margin or supplementary wording was cropped to match the sign format shown in the Traffic Police handbook.
+The sign artwork below comes from Land Transport Authority standard drawings and other sign illustrations published on Wikimedia Commons. The illustrations were resized and assembled into study charts. On some drawings the surrounding margin or supplementary wording was cropped to match the sign format shown in the Traffic Police handbook.
 
 The source pages for the two railway signs describe historical designs. Both pictograms remain in the current Basic Theory handbook at printed page 17. For the breakdown triangle and special-zone panels, Lesson 3B links directly to the original handbook illustrations. [Traffic Police handbook, printed pp. 17–18](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=18)
 
@@ -29,3 +29,14 @@ The source pages for the two railway signs describe historical designs. Both pic
 | U-turn ahead | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Warning_-_U-Turn.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | No Waiting | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Prohibitory_-_No_waiting.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | Quay, river bank or sea | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Warning_-_Quayside_or_river_bank.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| Reduce Speed Now | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Warning_-_Reduce_speed_now.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| Speed Check Area | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Informatory_-_Speed_check_area.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| Keep Left Unless Overtaking | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Informatory_-_Keep_left_unless_overtaking.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| Road Works Ahead | [Woodennature](https://commons.wikimedia.org/wiki/File:Singapore_Road_Signs_-_Temporary_Sign_-_Advance_warning_of_road_works.svg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| Single Lane Traffic | [Woodennature](https://commons.wikimedia.org/wiki/File:Singapore_Road_Signs_-_Temporary_Sign_-_Single_Lane_Traffic.svg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| Detour Ahead | [Woodennature](https://commons.wikimedia.org/wiki/File:Singapore_Road_Signs_-_Temporary_Sign_-_Detour_ahead.svg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| Directional Detour | [Woodennature](https://commons.wikimedia.org/wiki/File:Singapore_Road_Signs_-_Temporary_Sign_-_Detour.svg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| One-way traffic | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Informatory_-_One_way_street.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| Sharp deviation | [Woodennature](https://commons.wikimedia.org/wiki/File:Singapore_Road_Signs_-_Warning_Sign_-_Sharp_Deviation_3.svg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| One-way street to the left | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Informatory_-_One_way_street_to_the_left.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| Curve alignment marker | [Government of Singapore - Land Transport Authority](https://commons.wikimedia.org/wiki/File:Singapore_road_sign_-_Warning_-_Curve_marker_-_Left.svg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
