@@ -50,8 +50,10 @@ The source pages for the two railway signs describe historical designs. Both pic
 
 ## Traffic Police handbook crops
 
-The additional Lesson 5A charts and the Lesson 5B charts use sign-only crops of the original figures from *Basic Theory of Driving*. The charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
+The additional Lesson 5A charts and the Lesson 5B and 6A charts use sign-only crops of the original figures from *Basic Theory of Driving*. The charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
 
 - Bus terminus, bus stop, taxi stop, taxi stand and timed bus-lane signs. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
 - Three turning lanes ahead, four waiting lanes ahead, and exclusive and shared left-turn lanes. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
 - Expressway boundaries, motorcyclist rain shelter, white walking sticks, zone endings, signals out of operation, speed regulating strips and parking enforcement signs. [Handbook, printed p. 23](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=24)
+- Pedestrian crossing facilities, pedestrian signals, and pedestrian crossing prohibition signs. [Handbook, printed p. 24](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=25)
+- Tunnel entrance signs and overhead lane-use signals. [Handbook, printed p. 25](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=26)
