@@ -4,15 +4,13 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 
 ![Signs 1–2. Sign 1 is a white, black-bordered Novena Square parking sign pointing right. Sign 2 is a brown Singapore Zoo sign with multilingual text, an animal picture and a left-pointing chevron.](quiz-signs-1-2.png)
 
-![Marking 3 has red text on a white panel that reads Danger, Highly Flammable.](quiz-marking-3.png)
-
-![Figure 4 shows side and rear views with yellow side strips and red rear strips. Figure 5 shows circular 70 and 50 km/h vehicle markings.](quiz-markings-4-5.png)
-
 **1.** You want the car park shown on Sign 1. You are in a straight-only lane and cannot change lanes safely before the turn. What should you do?
 
 - A. Stop in the straight-only lane and wait for a gap in the right-turn lane. The chevron requires you to turn here.
 - B. Turn right from the straight-only lane once oncoming traffic clears. Sign 1 indicates the route you need.
 - C. Continue as your lane allows and reroute. Sign 1 points towards the car park.
+
+![Signs 1–2. Sign 1 is a white, black-bordered Novena Square parking sign pointing right. Sign 2 is a brown Singapore Zoo sign with multilingual text, an animal picture and a left-pointing chevron.](quiz-signs-1-2.png)
 
 **2.** Which details of Sign 2 tell you its purpose and how to use it?
 
@@ -20,17 +18,23 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 - B. The multilingual text and picture identify the attraction, but the white chevron only separates the picture from the name.
 - C. The brown panel indicates a general road route. The animal picture shows the direction you should take.
 
+![Marking 3 has red text on a white panel that reads Danger, Highly Flammable.](quiz-marking-3.png)
+
 **3.** You see Marking 3 on a moving vehicle. What information is the marking meant to give?
 
 - A. The vehicle may carry dangerous goods if it stays within the speed shown on its rear.
 - B. The vehicle's load presents a high flammability hazard.
 - C. The route ahead goes through a location where flammable materials are stored.
 
+![Figure 4 shows side and rear views with yellow side strips and red rear strips. Figure 5 shows circular 70 and 50 km/h vehicle markings.](quiz-markings-4-5.png)
+
 **4.** A goods vehicle is exactly 10 m long. A trailer is exactly 5 m long and will be in a combination that does not exceed 10 m overall. Which statement is correct about these figures under the long-vehicle marking rules?
 
 - A. Both reach the thresholds, so both need the side and rear markings shown in Figure 4 under these length tests.
 - B. Neither vehicle exceeds its own length threshold, and the trailer combination does not exceed the separate rear-marking threshold.
 - C. The goods vehicle falls outside the length test, but the trailer starts to require the markings at exactly 5 m.
+
+![Figure 4 shows side and rear views with yellow side strips and red rear strips. Figure 5 shows circular 70 and 50 km/h vehicle markings.](quiz-markings-4-5.png)
 
 **5.** A goods vehicle is 10.4 m long. A different trailer is 5.4 m long. Which pattern should each have under the long-vehicle requirements?
 
@@ -49,6 +53,8 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 - A. No long-vehicle markings because the trailer itself is less than 5 m.
 - B. Side and rear markings because the combination's overall length applies to both requirements.
 - C. Rear marking because the combination exceeds 10 m. Its own length is below the threshold for the long-vehicle side markings.
+
+![Figure 4 shows side and rear views with yellow side strips and red rear strips. Figure 5 shows circular 70 and 50 km/h vehicle markings.](quiz-markings-4-5.png)
 
 **8.** You are driving a bus with a 70 km/h marking like the one in Figure 5. The posted limit is 60 km/h on the first stretch and 80 km/h on the second. What are the maximum speeds for the bus, assuming no other lower limit applies?
 
@@ -76,11 +82,14 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 
 ## Reasoning check
 
+![Figure 4 shows side and rear views with yellow side strips and red rear strips. Figure 5 shows circular 70 and 50 km/h vehicle markings.](quiz-markings-4-5.png)
+
 At night, you may see a long vehicle from the side as it crosses ahead, or from behind while you follow it. How do the yellow side markings and red rear marking help you judge what you are seeing in those two situations?
 
 ## Follow-up
 
+1. A goods vehicle is **10.6 m** long. Under the long-vehicle marking rules, give the minimum number and colour of reflectors on **each side** and at the **rear**. How many side reflectors does that make in total?
+
 ![Side view of a towing vehicle and trailer. The top measurement spans both vehicles. The bottom measurement spans only the trailer.](trailer-lengths.png)
 
-1. A goods vehicle is **10.6 m** long. Under the long-vehicle marking rules, give the minimum number and colour of reflectors on **each side** and at the **rear**. How many side reflectors does that make in total?
 2. The trailer in the diagram is **exactly 5 m** long and the whole combination is **11 m**. Which long-vehicle reflector requirements apply to the trailer? What changes if the same trailer is drawn in a combination that is **exactly 10 m** overall? Explain which length decides each requirement.

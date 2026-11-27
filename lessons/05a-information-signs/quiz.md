@@ -4,8 +4,6 @@ Choose one answer per question. Try the quiz from memory. Mark any guess with `?
 
 ![Signs 1–3. 1 has a red cap on the right branch. 2 has a red cap on the upright line. 3 reads Red Light Camera.](quiz-road-information.png)
 
-![Signs 4–6. 4 is a U-turn arrow with a 2,500 kg unladen-weight plate. 5 and 6 show a bus leaving a bay. 5 has a small give-way triangle.](quiz-uturn-bus-priority.png)
-
 **1.** Your route needs a through connection. You see Sign 1 at one junction and Sign 2 on another road. Which reading is correct?
 
 - A. Sign 1 marks the end of the road you are on. Sign 2 marks the end of a side road.
@@ -42,11 +40,15 @@ Choose one answer per question. Try the quiz from memory. Mark any guess with `?
 - B. Bus-only lane only.
 - C. Full-day and bus-only lanes.
 
+![Signs 1–3. 1 has a red cap on the right branch. 2 has a red cap on the upright line. 3 reads Red Light Camera.](quiz-road-information.png)
+
 **7.** After Sign 3, the traffic light changes from green to steady amber. You are far enough away to stop smoothly. What should you do?
 
 - A. Continue if you can cross the stop line before red.
 - B. Brake smoothly and stop before the stop line.
 - C. Reduce speed and stop at the line only if the signal turns red before you reach it.
+
+![Signs 4–6. 4 is a U-turn arrow with a 2,500 kg unladen-weight plate. 5 and 6 show a bus leaving a bay. 5 has a small give-way triangle.](quiz-uturn-bus-priority.png)
 
 **8.** You see Sign 4. Your vehicle weighs exactly 2,500 kg unladen and 2,900 kg with its load. There is an unsigned divider gap before the sign and the designated U-turn opening after it. Assume no other restriction applies and the turn can be made safely. What does the sign permit?
 
@@ -72,6 +74,8 @@ Choose one answer per question. Try the quiz from memory. Mark any guess with `?
 - B. Stay in the left lane and continue straight because the neighbouring lane shares the left turn.
 - C. Move beyond both lanes because a shared turn lane may be used only by turning vehicles.
 
+![Signs 4–6. 4 is a U-turn arrow with a 2,500 kg unladen-weight plate. 5 and 6 show a bus leaving a bay. 5 has a small give-way triangle.](quiz-uturn-bus-priority.png)
+
 **12.** At Sign 5, you have passed the first painted warning triangle and are approaching the Bus Give-Way Line. A bus stopped in the bay signals to pull out through the box. The box is still empty. Where should you wait?
 
 - A. At the far edge of the box, since the bus is still stationary.
@@ -91,5 +95,7 @@ Choose one answer per question. Try the quiz from memory. Mark any guess with `?
 - C. Shift to neutral when the slope begins and regulate speed with the foot brake.
 
 ## Reasoning check
+
+![Signs 4–6. 4 is a U-turn arrow with a 2,500 kg unladen-weight plate. 5 and 6 show a bus leaving a bay. 5 has a small give-way triangle.](quiz-uturn-bus-priority.png)
 
 At Sign 5, why does stopping **before** the line matter even when the bus has yet to move and the yellow box looks empty? Explain what changes for the bus if you roll past the line.

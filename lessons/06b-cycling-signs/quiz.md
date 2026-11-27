@@ -4,13 +4,13 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 
 ![Signs 1–3. Three red-slash panels show 1 a bicycle on its own, 2 a pedestrian with pedal cycles, and 3 a person riding a bicycle.](quiz-signs-1-3.png)
 
-![Signs 4–7. Sign 4 shows a bicycle in a white triangle on blue. Sign 5 shows a white bicycle on blue. Sign 6 has a crossed-out bicycle on blue above No Parking Of Bicycle. Sign 7 reads Cyclists Ahead and Slow.](quiz-signs-4-7.png)
-
 **1.** At one entrance you see Sign 1. At another entrance you see Sign 3 and confirm that pedestrians may walk their bicycles along that path. You need to take your bicycle with you. Which choice follows the signs?
 
 - A. Dismount before either sign, since both panels give the same instruction for a person pushing a bicycle.
 - B. Dismount before Sign 3 and push the bicycle along that path.
 - C. Ride through Sign 3 at walking speed and dismount only when you reach pedestrians.
+
+![Signs 1–3. Three red-slash panels show 1 a bicycle on its own, 2 a pedestrian with pedal cycles, and 3 a person riding a bicycle.](quiz-signs-1-3.png)
 
 **2.** A walking friend and a friend riding a bicycle approach Sign 2. They want to continue together. What should they do?
 
@@ -18,11 +18,15 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 - B. The walker can continue on that route while the cyclist takes another route.
 - C. Both can continue if the cyclist gets off before passing the sign.
 
+![Signs 4–7. Sign 4 shows a bicycle in a white triangle on blue. Sign 5 shows a white bicycle on blue. Sign 6 has a crossed-out bicycle on blue above No Parking Of Bicycle. Sign 7 reads Cyclists Ahead and Slow.](quiz-signs-4-7.png)
+
 **3.** You need to leave a bicycle for a few minutes. A rack is marked by Sign 5 in one place. Another spot is marked by Sign 6. Which choice fits the signs?
 
 - A. Use the signed rack if it is free, or park at Sign 6 if the bicycle can be left without blocking anyone.
 - B. Use Sign 6 for a short stay and Sign 5 for a longer stay.
 - C. Use the rack by Sign 5 and leave the area at Sign 6 clear of parked bicycles.
+
+![Signs 4–7. Sign 4 shows a bicycle in a white triangle on blue. Sign 5 shows a white bicycle on blue. Sign 6 has a crossed-out bicycle on blue above No Parking Of Bicycle. Sign 7 reads Cyclists Ahead and Slow.](quiz-signs-4-7.png)
 
 **4.** You slow after passing Sign 7. Farther on, at Sign 4, a rider starts crossing. There are no working signals or officers controlling the crossing. What should you do?
 
