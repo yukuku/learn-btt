@@ -77,3 +77,10 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 ## Reasoning check
 
 At night, you may see a long vehicle from the side as it crosses ahead, or from behind while you follow it. How do the yellow side markings and red rear marking help you judge what you are seeing in those two situations?
+
+## Follow-up
+
+![Side view of a towing vehicle and trailer. The top measurement spans both vehicles. The bottom measurement spans only the trailer.](trailer-lengths.png)
+
+1. A goods vehicle is **10.6 m** long. Under the long-vehicle marking rules, give the minimum number and colour of reflectors on **each side** and at the **rear**. How many side reflectors does that make in total?
+2. The trailer in the diagram is **exactly 5 m** long and the whole combination is **11 m**. Which long-vehicle reflector requirements apply to the trailer? What changes if the same trailer is drawn in a combination that is **exactly 10 m** overall? Explain which length decides each requirement.

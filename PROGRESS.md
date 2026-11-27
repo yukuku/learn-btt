@@ -26,7 +26,9 @@ Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. 
 
 [Lesson 7C · EMAS symbols and lane numbers](lessons/07c-emas-symbols/lesson.md) is complete. [Quiz 7C](lessons/07c-emas-symbols/quiz.md) scored **14/14** (B A C C B A B C A B C A C B), with no guesses marked. The learner correctly counted from the right without the shoulder, located lane 4 as second from the left on a five-lane carriageway, and proposed moving safely into an open lane, such as lane 5. Feedback added that if the adjacent lane is occupied, ease off, look ahead and wait for a safe gap if a lane change is needed. The mixed recall on travel-time delay and exit closure was correct.
 
-[Lesson 7D · Facility signs and vehicle markings](lessons/07d-facility-and-vehicle-markings/lesson.md) covers printed page 34. Resume with [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md). Ask for 11 letters, guesses marked with `?`, and the short explanation of what the side and rear reflectors tell a driver at night. After grading and clearing any misunderstandings, mark p. 34 complete. Then start road markings at printed p. 35 and teach the pp. 35–43 block in manageable sections.
+[Lesson 7D · Facility signs and vehicle markings](lessons/07d-facility-and-vehicle-markings/lesson.md) has been taught. [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md) scored **9/11** (C A B B? B A B A B C B). Q4 was correct with a guess. Q5 and Q7 were missed. Feedback clarified that three yellow reflective markings are required on each side, giving a minimum of six in total. It also explained the separate overall-length test for a trailer's rear marking. The learner linked yellow markings to a side-on view and red to seeing a vehicle ahead. Feedback clarified that the red reflector is on the other vehicle's rear. Both mixed recalls were correct.
+
+Resume with [the two long-vehicle marking follow-ups](lessons/07d-facility-and-vehicle-markings/quiz.md#follow-up). Check the minimum count on each side and at the rear, and how exactly 5 m of trailer length and exactly 10 m of overall combination length affect the rules. Once corrected, mark printed p. 34 complete and start road markings at p. 35.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -46,9 +48,11 @@ After each study exchange, update this file with the result, open review items, 
 | 26 Nov 2026 | [Quiz 7A](lessons/07a-directional-signs/quiz.md) · Directional signs | Multiple choice 12/12. Q9 route guidance clarified. Reasoning and cycling-gap recall correct. |
 | 27 Nov 2026 | [Quiz 7B](lessons/07b-emas-displays/quiz.md) · EMAS displays | Multiple choice 13/13. No guesses marked. Closure reasoning and both mixed recalls correct. |
 | 27 Nov 2026 | [Quiz 7C](lessons/07c-emas-symbols/quiz.md) · EMAS symbols and lane numbers | Multiple choice 14/14. No guesses marked. Lane identification, safe lane-change reasoning and mixed recall correct. |
+| 27 Nov 2026 | [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md) · Facility signs and vehicle markings | Multiple choice 9/11. Q4 correct with a guess. Q5 and Q7 missed. Both mixed recalls correct. Follow-up pending. |
 
 ## Review queue
 
+- Long-vehicle markings · Quiz 7D Q5 and Q7 missed. Use the follow-up to check yellow reflectors per side, red rear reflectors, and the two trailer length tests.
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
 - Cycling groups · Quiz 7A Q12 correctly explained how to pass in stages using the gap when safe. Include in later cumulative review.
 - Directional arrows · Quiz 7B Q13 correctly reapplied the distinction from Quiz 7A Q9. Include destination guidance and permitted lane movements in cumulative review.

@@ -39,6 +39,8 @@ For applicable long goods vehicles and trailers, the markings include **at least
 
 Read **more than** carefully. Exactly 10 m or exactly 5 m does not exceed the relevant figure. There is also a separate **rear-marking** rule for a trailer in a combination whose **overall length exceeds 10 m**, even when the trailer itself is 5 m or shorter. The trailer's own length determines whether the long-vehicle side-marking requirement in rule 4A applies. [Traffic Police handbook, printed p. 34](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=35) · [Road Traffic (Motor Vehicles, Rear and Side Markings) Rules, rules 4 and 4A](https://sso.agc.gov.sg/SL/RTA1961-R18)
 
+![Side view of a towing vehicle and trailer. The top measurement spans both vehicles. The bottom measurement spans only the trailer.](trailer-lengths.png)
+
 **Check yourself.** A goods vehicle and a mobile crane are each 11 m long. Which markings would you expect on each under the long-vehicle rules?
 
 ## 4. Use the lower speed limit
