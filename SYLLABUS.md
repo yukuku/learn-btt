@@ -15,8 +15,8 @@ The handbook explicitly marks Part B as tested. The full course also reviews Par
 - [x] p. 26 · Pedal-cycle signs and cycling rules. [Lesson 6B](lessons/06b-cycling-signs/lesson.md).
 - [x] pp. 27–28 · Directional signs. [Lesson 7A](lessons/07a-directional-signs/lesson.md).
 - [x] pp. 29–31 · EMAS display types and route diagrams. [Lesson 7B](lessons/07b-emas-displays/lesson.md).
-- [ ] pp. 32–33 · EMAS symbols, lane numbering and abbreviations. [Lesson 7C](lessons/07c-emas-symbols/lesson.md).
-- [ ] p. 34 · Facility signs and vehicle markings.
+- [x] pp. 32–33 · EMAS symbols, lane numbering and abbreviations. [Lesson 7C](lessons/07c-emas-symbols/lesson.md).
+- [ ] p. 34 · Facility signs and vehicle markings. [Lesson 7D](lessons/07d-facility-and-vehicle-markings/lesson.md).
 - [ ] pp. 35–43 · Road markings, direction arrows, and merging arrows.
 - [ ] pp. 44–49 · Traffic lights, signals on the road, signals from police officers, and hand signals.
 - [ ] pp. 50–52 · Keeping left, lane discipline, overtaking, road-hogging, and speed limits.

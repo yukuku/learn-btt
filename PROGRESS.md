@@ -24,7 +24,9 @@ Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. 
 
 [Lesson 7B · Reading EMAS displays](lessons/07b-emas-displays/lesson.md) is complete. [Quiz 7B](lessons/07b-emas-displays/quiz.md) scored **13/13** (B C A B C A B A C B A C B), with no guesses marked. The learner correctly explained when a main-route closure requires the open exit and when a closed exit requires continuing on the permitted route. Both recalls were correct, including the directional sign question and the distinction between a map cross and an overhead lane closure.
 
-[Lesson 7C · EMAS symbols and lane numbers](lessons/07c-emas-symbols/lesson.md) covers the symbols, lane numbering and abbreviations on printed pp. 32–33. Resume with [Quiz 7C](lessons/07c-emas-symbols/quiz.md). Ask for 14 letters, guesses marked with `?`, and the short reasoning check about lane 4 on a five-lane carriageway. After grading and clearing any misunderstandings, mark pp. 32–33 complete and teach facility signs and vehicle markings on printed p. 34.
+[Lesson 7C · EMAS symbols and lane numbers](lessons/07c-emas-symbols/lesson.md) is complete. [Quiz 7C](lessons/07c-emas-symbols/quiz.md) scored **14/14** (B A C C B A B C A B C A C B), with no guesses marked. The learner correctly counted from the right without the shoulder, located lane 4 as second from the left on a five-lane carriageway, and proposed moving safely into an open lane, such as lane 5. Feedback added that if the adjacent lane is occupied, ease off, look ahead and wait for a safe gap if a lane change is needed. The mixed recall on travel-time delay and exit closure was correct.
+
+[Lesson 7D · Facility signs and vehicle markings](lessons/07d-facility-and-vehicle-markings/lesson.md) covers printed page 34. Resume with [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md). Ask for 11 letters, guesses marked with `?`, and the short explanation of what the side and rear reflectors tell a driver at night. After grading and clearing any misunderstandings, mark p. 34 complete. Then start road markings at printed p. 35 and teach the pp. 35–43 block in manageable sections.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -43,6 +45,7 @@ After each study exchange, update this file with the result, open review items, 
 | 26 Nov 2026 | [Quiz 6B](lessons/06b-cycling-signs/quiz.md) · Cycling signs and road rules | Multiple choice 15/16. Q9 missed. Tunnel-entry recall correct. Handbrake and single-file formation corrected. Overtaking rationale queued for review. |
 | 26 Nov 2026 | [Quiz 7A](lessons/07a-directional-signs/quiz.md) · Directional signs | Multiple choice 12/12. Q9 route guidance clarified. Reasoning and cycling-gap recall correct. |
 | 27 Nov 2026 | [Quiz 7B](lessons/07b-emas-displays/quiz.md) · EMAS displays | Multiple choice 13/13. No guesses marked. Closure reasoning and both mixed recalls correct. |
+| 27 Nov 2026 | [Quiz 7C](lessons/07c-emas-symbols/quiz.md) · EMAS symbols and lane numbers | Multiple choice 14/14. No guesses marked. Lane identification, safe lane-change reasoning and mixed recall correct. |
 
 ## Review queue
 
