@@ -2,7 +2,7 @@
 
 ## Active checkpoint
 
-Updated 27 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
+Updated 28 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
 
 Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. At No Waiting, the learner declined to wait and identified immediate pickup. At No Stopping, the learner stopped for a pedestrian already using the zebra crossing despite there being no vehicle ahead.
 
@@ -30,7 +30,9 @@ Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. 
 
 The learner is preparing for **Class 3A**. The [Class 3/3A course description](https://www.cdc.com.sg/course/class-33a/) uses the shared BTT preparation. [Practice Basic Theory Test 1, Q10](https://sgbasictheorytest.com/practice-basic-theory-test-1/) directly tests the long goods vehicle's reflector count and placement. Quiz 7D's trailer-combination case is extra application of regulations. Keep core checks grounded in the handbook and use the [Traffic Police practice sets](https://www.police.gov.sg/e-services/practise-driving-and-riding-theory-test) to calibrate question style.
 
-[Lesson 8A · Markings across the road](lessons/08a-markings-across-road/lesson.md) covers printed pp. 35–36. Resume with [Quiz 8A](lessons/08a-markings-across-road/quiz.md). Ask for 11 letters, guesses marked with `?`, and the explanation of stop versus give-way lines. Q10 is a fresh exam-style recall check of the reflector count. After grading and resolving any misunderstandings, mark pp. 35–36 complete and continue with markings along the road starting at printed p. 37.
+[Lesson 8A · Markings across the road](lessons/08a-markings-across-road/lesson.md) has been taught. [Quiz 8A](lessons/08a-markings-across-road/quiz.md) scored **10/11** (B A A B C A C B A C B), with no guesses marked. Q3 was the only miss. Feedback clarified that a solid stop line shows where to stop when the controlling sign or signal requires it. A green light with a clear crossing and junction allows the permitted movement. The learner correctly distinguished the give-way approach from the approach with a STOP sign and checked both directions on the major road. Both mixed recalls were correct, including the long-vehicle reflector count in Q10.
+
+Resume with [the stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up). Check that the learner proceeds when safe on green, stops close to and before the same line if the signal turns steady amber with sufficient room to stop, and explains that the signal determines when a stop is required. Once corrected, mark printed pp. 35–36 complete and continue with markings along the road starting at printed p. 37.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -51,10 +53,12 @@ After each study exchange, update this file with the result, open review items, 
 | 27 Nov 2026 | [Quiz 7B](lessons/07b-emas-displays/quiz.md) · EMAS displays | Multiple choice 13/13. No guesses marked. Closure reasoning and both mixed recalls correct. |
 | 27 Nov 2026 | [Quiz 7C](lessons/07c-emas-symbols/quiz.md) · EMAS symbols and lane numbers | Multiple choice 14/14. No guesses marked. Lane identification, safe lane-change reasoning and mixed recall correct. |
 | 27 Nov 2026 | [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md) · Facility signs and vehicle markings | Multiple choice 9/11. Q4 correct with a guess. Q5 and Q7 missed. Both mixed recalls and both follow-ups correct. |
+| 28 Nov 2026 | [Quiz 8A](lessons/08a-markings-across-road/quiz.md) · Markings across the road | Multiple choice 10/11. Q3 missed. Stop-versus-give-way reasoning and both mixed recalls correct. Stop-line follow-up pending. |
 
 ## Review queue
 
-- Long-vehicle markings · Both follow-ups correct. Quiz 8A Q10 rechecks the core reflector count and placement.
+- Stop line and traffic signals · Quiz 8A Q3 missed. Check what a driver does at the same line on green and steady amber in the follow-up.
+- Long-vehicle markings · Quiz 8A Q10 correctly rechecked the reflector count and placement. Include in later cumulative review.
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
 - Cycling groups · Quiz 7A Q12 correctly explained how to pass in stages using the gap when safe. Include in later cumulative review.
 - Directional arrows · Quiz 7B Q13 correctly reapplied the distinction from Quiz 7A Q9. Include destination guidance and permitted lane movements in cumulative review.

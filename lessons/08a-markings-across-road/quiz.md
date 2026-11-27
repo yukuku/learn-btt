@@ -95,3 +95,9 @@ Choose one answer per question. Mark guesses with `?` and send **11 letters in o
 ![Figures 1–2. Figure 1 has two rows of short white dashes across a side-road approach. Figure 2 has one solid white line across the pictured lane.](quiz-markings-1-2.png)
 
 Two side roads join the same major road. One has the give-way lines in Figure 1. The other has the stop line in Figure 2 and a STOP sign. The main road looks empty at both. Why can your approach differ, and what must you check before entering either junction?
+
+## Follow-up
+
+![Figures 1–2. Figure 1 has two rows of short white dashes across a side-road approach. Figure 2 has one solid white line across the pictured lane.](quiz-markings-1-2.png)
+
+You approach a solid white stop line like the one in Figure 2 at a signal-controlled junction. You intend to go straight, the signal facing you is green, and the crossing and junction beyond are clear. What do you do if the signal **stays green**? What changes if it turns **steady amber** while you still have enough room to stop safely? State what tells you when to stop and where to stop.
