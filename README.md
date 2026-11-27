@@ -24,6 +24,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 7D · Facility signs and vehicle markings | [Lesson 7D](lessons/07d-facility-and-vehicle-markings/lesson.md) | [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md) |
 | 8A · Markings across the road | [Lesson 8A](lessons/08a-markings-across-road/lesson.md) | [Quiz 8A](lessons/08a-markings-across-road/quiz.md) |
 | 8B · Markings along the road | [Lesson 8B](lessons/08b-markings-along-road/lesson.md) | [Quiz 8B](lessons/08b-markings-along-road/quiz.md) |
+| 8C · School zones, yellow boxes, chevrons and bus lanes | [Lesson 8C](lessons/08c-school-zones-and-bus-lanes/lesson.md) | [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 

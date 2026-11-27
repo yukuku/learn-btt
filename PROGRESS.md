@@ -34,7 +34,9 @@ The learner is preparing for **Class 3A**. The [Class 3/3A course description](h
 
 The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) was correct on all three points. The learner would proceed carefully on green when the junction is clear, stop before the solid line on steady amber with enough room to stop safely, and use the signal to determine when a stop is required and the line for where to stop.
 
-[Lesson 8B · Markings along the road](lessons/08b-markings-along-road/lesson.md) is ready. Resume with [Quiz 8B](lessons/08b-markings-along-road/quiz.md) and its reasoning check if the learner has read the lesson. It covers centre lines, kerb restrictions, and accelerating and decelerating lanes on printed pp. 37–38. Mark those pages complete once the quiz and any corrections are checked. Continue from printed p. 39 with school-zone markings, yellow boxes, chevrons, and then bus lane markings.
+[Lesson 8B · Markings along the road](lessons/08b-markings-along-road/lesson.md) is complete. [Quiz 8B](lessons/08b-markings-along-road/quiz.md) scored **13/13** (B C A B C A B A C B C A B), with no guesses marked. The reasoning check was correct. Double solid yellow allows an immediate pickup where safe and otherwise permitted, with no waiting. Double yellow zigzags prohibit even an immediate pickup. Q12 correctly applied the rule on a green signal when a queue blocks the exit.
+
+[Lesson 8C · School zones, yellow boxes, chevrons and bus lanes](lessons/08c-school-zones-and-bus-lanes/lesson.md) is ready. Resume with [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) and its reasoning check if the learner has read the lesson. The lesson covers printed pp. 39–41, including the two timed bus lanes, the Bus Priority Box, and the enhanced chevron zone beside a bus stop. It also covers the current Enhanced School Zone hours and the 24-hour bus-only lane rule. Mark these pages complete after the quiz and any corrections. Continue with printed pp. 42–43 on other markings, direction arrows and merging arrows. The detailed turning situations at yellow boxes are still scheduled for printed pp. 54–55.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -56,10 +58,11 @@ After each study exchange, update this file with the result, open review items, 
 | 27 Nov 2026 | [Quiz 7C](lessons/07c-emas-symbols/quiz.md) · EMAS symbols and lane numbers | Multiple choice 14/14. No guesses marked. Lane identification, safe lane-change reasoning and mixed recall correct. |
 | 27 Nov 2026 | [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md) · Facility signs and vehicle markings | Multiple choice 9/11. Q4 correct with a guess. Q5 and Q7 missed. Both mixed recalls and both follow-ups correct. |
 | 28 Nov 2026 | [Quiz 8A](lessons/08a-markings-across-road/quiz.md) · Markings across the road | Multiple choice 10/11. Q3 missed. Stop-versus-give-way reasoning and both mixed recalls correct. Stop-line follow-up correct on all three points. |
+| 28 Nov 2026 | [Quiz 8B](lessons/08b-markings-along-road/quiz.md) · Markings along the road | Multiple choice 13/13. Reasoning on double solid yellow versus double yellow zigzags correct. Green signal with a blocked junction correctly rechecked. |
 
 ## Review queue
 
-- Stop line and traffic signals · Quiz 8A Q3 missed and corrected in the follow-up. Space the next recall out. Quiz 8B checks a green signal with a blocked junction.
+- Stop line and traffic signals · Quiz 8A Q3 was corrected in the follow-up. Quiz 8B Q12 correctly checked the response to green when the exit is blocked. Include this topic in later cumulative review.
 - Long-vehicle markings · Quiz 8A Q10 correctly rechecked the reflector count and placement. Include in later cumulative review.
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
 - Cycling groups · Quiz 7A Q12 correctly explained how to pass in stages using the gap when safe. Include in later cumulative review.
