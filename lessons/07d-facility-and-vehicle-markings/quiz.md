@@ -44,7 +44,7 @@ Choose one answer per question. Try from memory, mark any guesses with `?`, and 
 - B. Both need the same side and rear markings because both exceed 10 m.
 - C. The crane needs only the yellow side markings. The goods vehicle needs side and rear markings.
 
-**7.** A trailer is 4.8 m long and is part of a combination that is 10.7 m overall. Which long-vehicle marking condition applies to the trailer?
+**7. Extra regulation practice.** A trailer is 4.8 m long and is part of a combination that is 10.7 m overall. Which long-vehicle marking condition applies to the trailer?
 
 - A. No long-vehicle markings because the trailer itself is less than 5 m.
 - B. Side and rear markings because the combination's overall length applies to both requirements.

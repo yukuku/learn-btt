@@ -2,6 +2,8 @@
 
 The handbook explicitly marks Part B as tested. The full course also reviews Parts A and C. Page numbers refer to the printed handbook from 2 January 2026. Teach and check each listed subsection, including signs, markings, diagrams, exceptions, and thresholds on its pages. Mark an item complete after the learner has answered a check and corrected any misunderstandings. Revisit weak items in later mixed checks.
 
+The learner is preparing for Class 3A. The standard BTT scope is shared with Class 3. [ComfortDelGro Class 3/3A theory training](https://www.cdc.com.sg/course/class-33a/)
+
 ### Part B · Tested topics
 
 - [x] pp. 9–10 · Mandatory signs. [Lesson 1](lessons/01-mandatory-signs/lesson.md).
@@ -16,8 +18,9 @@ The handbook explicitly marks Part B as tested. The full course also reviews Par
 - [x] pp. 27–28 · Directional signs. [Lesson 7A](lessons/07a-directional-signs/lesson.md).
 - [x] pp. 29–31 · EMAS display types and route diagrams. [Lesson 7B](lessons/07b-emas-displays/lesson.md).
 - [x] pp. 32–33 · EMAS symbols, lane numbering and abbreviations. [Lesson 7C](lessons/07c-emas-symbols/lesson.md).
-- [ ] p. 34 · Facility signs and vehicle markings. [Lesson 7D](lessons/07d-facility-and-vehicle-markings/lesson.md).
-- [ ] pp. 35–43 · Road markings, direction arrows, and merging arrows.
+- [x] p. 34 · Facility signs and vehicle markings. [Lesson 7D](lessons/07d-facility-and-vehicle-markings/lesson.md).
+- [ ] pp. 35–36 · Markings across the road. [Lesson 8A](lessons/08a-markings-across-road/lesson.md).
+- [ ] pp. 37–43 · Markings along and on the road, direction arrows, and merging arrows.
 - [ ] pp. 44–49 · Traffic lights, signals on the road, signals from police officers, and hand signals.
 - [ ] pp. 50–52 · Keeping left, lane discipline, overtaking, road-hogging, and speed limits.
 - [ ] pp. 52–56 · Junction priority, roundabouts, expressways, yellow boxes, and U-turns.
@@ -47,4 +50,4 @@ The course readiness benchmark is full coverage, a cleared review queue, and at 
 - Official practice sets and description of the 50-question, 50-minute test format. [Traffic Police practice](https://www.police.gov.sg/e-services/practise-driving-and-riding-theory-test), [SPF test format announcement](https://www.police.gov.sg/media-hub/news/2023/03/20230329_online_mock_theory_test)
 - Timing and question-style references. CDC publishes a 45/50 benchmark for its internal evaluation. [CDC Internal Evaluation](https://cdc.ladesk.com/266484-What-is-Internal-Evaluation--Is-Internal-Evaluation-Compulsory), [sgbtt mock](https://sgbtt.app/btt/), [GoBTT mock](https://www.gobtt.com/mock/btt/), [RiverMap visual practice examples](https://rivermaplearning.com/singapore-basic-theory-test/)
 
-Use the current Traffic Police handbook and official sources for rules. Check current legislation, LTA, or SPF for later changes before teaching time-sensitive details. Compare third-party practice answers against those sources.
+Use the current Traffic Police handbook and official sources for rules. Check current legislation, LTA, or SPF for later changes before teaching time-sensitive details. Compare third-party practice answers against those sources. Use the official practice to calibrate exam-style checks and label any added statutory details as extra practice. For example, a public mock tests the reflector count and placement in a short item. [Practice Basic Theory Test 1, Q10](https://sgbasictheorytest.com/practice-basic-theory-test-1/)

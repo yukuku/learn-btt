@@ -22,6 +22,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 7B · Reading EMAS displays | [Lesson 7B](lessons/07b-emas-displays/lesson.md) | [Quiz 7B](lessons/07b-emas-displays/quiz.md) |
 | 7C · EMAS symbols and lane numbers | [Lesson 7C](lessons/07c-emas-symbols/lesson.md) | [Quiz 7C](lessons/07c-emas-symbols/quiz.md) |
 | 7D · Facility signs and vehicle markings | [Lesson 7D](lessons/07d-facility-and-vehicle-markings/lesson.md) | [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md) |
+| 8A · Markings across the road | [Lesson 8A](lessons/08a-markings-across-road/lesson.md) | [Quiz 8A](lessons/08a-markings-across-road/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
