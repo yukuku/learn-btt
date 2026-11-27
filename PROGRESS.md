@@ -2,7 +2,7 @@
 
 ## Active checkpoint
 
-Updated 26 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
+Updated 27 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
 
 Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. At No Waiting, the learner declined to wait and identified immediate pickup. At No Stopping, the learner stopped for a pedestrian already using the zebra crossing despite there being no vehicle ahead.
 
@@ -22,7 +22,9 @@ Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. 
 
 [Lesson 7A · Directional signs](lessons/07a-directional-signs/lesson.md) is complete. [Quiz 7A](lessons/07a-directional-signs/quiz.md) scored **12/12** (B C A C B A C B A A C B), with no guesses marked. At Q9 the learner asked whether the left arrow required a left turn. Feedback clarified that the arrow indicates the route for the chosen destination, while lane markings, regulatory signs and signals control movements. The learner correctly explained choosing a lane early and following the allowed movement before rerouting if the exit cannot be reached safely. Q12 correctly applied the gap between cycling groups to overtaking in stages.
 
-[Lesson 7B · Reading EMAS displays](lessons/07b-emas-displays/lesson.md) covers all three display types on printed pp. 29–31. Resume with [Quiz 7B](lessons/07b-emas-displays/quiz.md). Ask for 13 letters, guesses marked with `?`, and the explanation of a main-route closure versus an exit closure. Q13 checks the directional arrow question from Quiz 7A. After grading and clearing misunderstandings, mark pp. 29–31 complete. Then teach individual EMAS symbols and common abbreviations on pp. 32–33, followed by facility signs and vehicle markings on p. 34.
+[Lesson 7B · Reading EMAS displays](lessons/07b-emas-displays/lesson.md) is complete. [Quiz 7B](lessons/07b-emas-displays/quiz.md) scored **13/13** (B C A B C A B A C B A C B), with no guesses marked. The learner correctly explained when a main-route closure requires the open exit and when a closed exit requires continuing on the permitted route. Both recalls were correct, including the directional sign question and the distinction between a map cross and an overhead lane closure.
+
+[Lesson 7C · EMAS symbols and lane numbers](lessons/07c-emas-symbols/lesson.md) covers the symbols, lane numbering and abbreviations on printed pp. 32–33. Resume with [Quiz 7C](lessons/07c-emas-symbols/quiz.md). Ask for 14 letters, guesses marked with `?`, and the short reasoning check about lane 4 on a five-lane carriageway. After grading and clearing any misunderstandings, mark pp. 32–33 complete and teach facility signs and vehicle markings on printed p. 34.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -40,12 +42,13 @@ After each study exchange, update this file with the result, open review items, 
 | 26 Nov 2026 | [Quiz 6A](lessons/06a-crossings-tunnels/quiz.md) · Pedestrian crossings and tunnel signs | Multiple choice 14/14. Q7 correct with a guess. Flashing-green reasoning and both mixed-recall items correct. |
 | 26 Nov 2026 | [Quiz 6B](lessons/06b-cycling-signs/quiz.md) · Cycling signs and road rules | Multiple choice 15/16. Q9 missed. Tunnel-entry recall correct. Handbrake and single-file formation corrected. Overtaking rationale queued for review. |
 | 26 Nov 2026 | [Quiz 7A](lessons/07a-directional-signs/quiz.md) · Directional signs | Multiple choice 12/12. Q9 route guidance clarified. Reasoning and cycling-gap recall correct. |
+| 27 Nov 2026 | [Quiz 7B](lessons/07b-emas-displays/quiz.md) · EMAS displays | Multiple choice 13/13. No guesses marked. Closure reasoning and both mixed recalls correct. |
 
 ## Review queue
 
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
 - Cycling groups · Quiz 7A Q12 correctly explained how to pass in stages using the gap when safe. Include in later cumulative review.
-- Directional arrows · Clarified in Quiz 7A Q9 that the arrow gives the route to the named destination. Quiz 7B Q13 rechecks that distinction.
+- Directional arrows · Quiz 7B Q13 correctly reapplied the distinction from Quiz 7A Q9. Include destination guidance and permitted lane movements in cumulative review.
 - Tunnel-entry limits · Quiz 6B Q15 correctly rechecked the Quiz 6A guess. Include entry restrictions and lane signals in a later cumulative review.
 - One-way traffic and Ahead Only · Quiz 5B Q13 and Quiz 6A Q14 correctly checked both signs. Include the distinction in later cumulative review.
 
