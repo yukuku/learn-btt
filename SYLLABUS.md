@@ -19,8 +19,9 @@ The learner is preparing for Class 3A. The standard BTT scope is shared with Cla
 - [x] pp. 29–31 · EMAS display types and route diagrams. [Lesson 7B](lessons/07b-emas-displays/lesson.md).
 - [x] pp. 32–33 · EMAS symbols, lane numbering and abbreviations. [Lesson 7C](lessons/07c-emas-symbols/lesson.md).
 - [x] p. 34 · Facility signs and vehicle markings. [Lesson 7D](lessons/07d-facility-and-vehicle-markings/lesson.md).
-- [ ] pp. 35–36 · Markings across the road. [Lesson 8A](lessons/08a-markings-across-road/lesson.md).
-- [ ] pp. 37–43 · Markings along and on the road, direction arrows, and merging arrows.
+- [x] pp. 35–36 · Markings across the road. [Lesson 8A](lessons/08a-markings-across-road/lesson.md).
+- [ ] pp. 37–38 · Centre lines, kerb restrictions, and accelerating and decelerating lane markings. [Lesson 8B](lessons/08b-markings-along-road/lesson.md).
+- [ ] pp. 39–43 · School-zone markings, yellow boxes, chevrons, bus lanes, other road markings, direction arrows, and merging arrows.
 - [ ] pp. 44–49 · Traffic lights, signals on the road, signals from police officers, and hand signals.
 - [ ] pp. 50–52 · Keeping left, lane discipline, overtaking, road-hogging, and speed limits.
 - [ ] pp. 52–56 · Junction priority, roundabouts, expressways, yellow boxes, and U-turns.

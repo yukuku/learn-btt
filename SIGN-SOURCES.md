@@ -50,7 +50,7 @@ The source pages for the two railway signs describe historical designs. Both pic
 
 ## Traffic Police handbook crops
 
-The additional Lesson 5A charts and the Lesson 5B through 8A charts use sign-only crops of the original figures from *Basic Theory of Driving*. The charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
+The additional Lesson 5A charts and the Lesson 5B through 8B charts use crops of the original figures from *Basic Theory of Driving*. The charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
 
 - Bus terminus, bus stop, taxi stop, taxi stand and timed bus-lane signs. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
 - Three turning lanes ahead, four waiting lanes ahead, and exclusive and shared left-turn lanes. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
@@ -63,3 +63,4 @@ The additional Lesson 5A charts and the Lesson 5B through 8A charts use sign-onl
 - EMAS hazard, speed, exit, lane reduction, emergency vehicle, event and arterial-road symbols. [Handbook, printed p. 32](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=33) · [Handbook, printed p. 33](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=34)
 - Facility and tourist direction signs, dangerous-goods placard, long-vehicle reflectors and vehicle speed markings. [Handbook, printed p. 34](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=35)
 - Road diagrams for give-way lines, stop lines, signalised pedestrian crossings, zebra crossings, raised crossings, ordinary humps and bus-friendly humps. [Handbook, printed p. 35](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=36) · [Handbook, printed p. 36](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=37)
+- Road diagrams for broken, single and double white centre lines, single and double solid yellow kerb lines, yellow kerb zigzags, and accelerating and decelerating lanes. [Handbook, printed p. 37](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=38) · [Handbook, printed p. 38](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=39)
