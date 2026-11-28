@@ -21,8 +21,8 @@ The learner is preparing for Class 3A. The standard BTT scope is shared with Cla
 - [x] p. 34 · Facility signs and vehicle markings. [Lesson 7D](lessons/07d-facility-and-vehicle-markings/lesson.md).
 - [x] pp. 35–36 · Markings across the road. [Lesson 8A](lessons/08a-markings-across-road/lesson.md).
 - [x] pp. 37–38 · Centre lines, kerb restrictions, and accelerating and decelerating lane markings. [Lesson 8B](lessons/08b-markings-along-road/lesson.md).
-- [ ] pp. 39–41 · School-zone markings, yellow boxes, chevrons, bus lanes and Bus Priority Boxes. [Lesson 8C](lessons/08c-school-zones-and-bus-lanes/lesson.md).
-- [ ] pp. 42–43 · Other road markings, direction arrows and merging arrows.
+- [x] pp. 39–41 · School-zone markings, yellow boxes, chevrons, bus lanes and Bus Priority Boxes. [Lesson 8C](lessons/08c-school-zones-and-bus-lanes/lesson.md).
+- [ ] pp. 42–43 · Other road markings, direction arrows and merging arrows. [Lesson 8D](lessons/08d-crossings-and-road-arrows/lesson.md).
 - [ ] pp. 44–49 · Traffic lights, signals on the road, signals from police officers, and hand signals.
 - [ ] pp. 50–52 · Keeping left, lane discipline, overtaking, road-hogging, and speed limits.
 - [ ] pp. 52–56 · Junction priority, roundabouts, expressways, yellow boxes, and U-turns.

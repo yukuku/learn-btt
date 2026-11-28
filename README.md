@@ -25,6 +25,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 8A · Markings across the road | [Lesson 8A](lessons/08a-markings-across-road/lesson.md) | [Quiz 8A](lessons/08a-markings-across-road/quiz.md) |
 | 8B · Markings along the road | [Lesson 8B](lessons/08b-markings-along-road/lesson.md) | [Quiz 8B](lessons/08b-markings-along-road/quiz.md) |
 | 8C · School zones, yellow boxes, chevrons and bus lanes | [Lesson 8C](lessons/08c-school-zones-and-bus-lanes/lesson.md) | [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) |
+| 8D · Crossings, direction arrows and merging | [Lesson 8D](lessons/08d-crossings-and-road-arrows/lesson.md) | [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
