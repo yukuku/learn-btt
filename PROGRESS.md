@@ -36,7 +36,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 8B · Markings along the road](lessons/08b-markings-along-road/lesson.md) is complete. [Quiz 8B](lessons/08b-markings-along-road/quiz.md) scored **13/13** (B C A B C A B A C B C A B), with no guesses marked. The reasoning check was correct. Double solid yellow allows an immediate pickup where safe and otherwise permitted, with no waiting. Double yellow zigzags prohibit even an immediate pickup. Q12 correctly applied the rule on a green signal when a queue blocks the exit.
 
-[Lesson 8C · School zones, yellow boxes, chevrons and bus lanes](lessons/08c-school-zones-and-bus-lanes/lesson.md) is ready. Resume with [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) and its reasoning check if the learner has read the lesson. The lesson covers printed pp. 39–41, including the two timed bus lanes, the Bus Priority Box, and the enhanced chevron zone beside a bus stop. It also covers the current Enhanced School Zone hours and the 24-hour bus-only lane rule. Mark these pages complete after the quiz and any corrections. Continue with printed pp. 42–43 on other markings, direction arrows and merging arrows. The detailed turning situations at yellow boxes are still scheduled for printed pp. 54–55.
+[Lesson 8C · School zones, yellow boxes, chevrons and bus lanes](lessons/08c-school-zones-and-bus-lanes/lesson.md) has been taught. [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) scored **13/14** (C A B B A C B C C C A B A C), with no guesses marked. Q9 was the only miss. A non-scheduled school or factory bus may travel in a timed bus lane during its operating hours, and must use a lawful place elsewhere for passenger pickup or drop-off. The learner correctly identified both waiting points in the reasoning check. The follow-up asks whose path is kept clear in each layout.
+
+Resume with the [Quiz 8C follow-up](lessons/08c-school-zones-and-bus-lanes/quiz.md#follow-up). Check the distinction between driving in the timed bus lane and stopping for passengers, and confirm that the learner recognises the side-road traffic path at the junction and the departing bus's path at the Bus Priority Box. Once cleared, mark printed pp. 39–41 complete and teach pp. 42–43 on other markings, direction arrows and merging arrows. Keep the detailed yellow-box turning cases scheduled for printed pp. 54–55.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -59,9 +61,11 @@ After each study exchange, update this file with the result, open review items, 
 | 27 Nov 2026 | [Quiz 7D](lessons/07d-facility-and-vehicle-markings/quiz.md) · Facility signs and vehicle markings | Multiple choice 9/11. Q4 correct with a guess. Q5 and Q7 missed. Both mixed recalls and both follow-ups correct. |
 | 28 Nov 2026 | [Quiz 8A](lessons/08a-markings-across-road/quiz.md) · Markings across the road | Multiple choice 10/11. Q3 missed. Stop-versus-give-way reasoning and both mixed recalls correct. Stop-line follow-up correct on all three points. |
 | 28 Nov 2026 | [Quiz 8B](lessons/08b-markings-along-road/quiz.md) · Markings along the road | Multiple choice 13/13. Reasoning on double solid yellow versus double yellow zigzags correct. Green signal with a blocked junction correctly rechecked. |
+| 28 Nov 2026 | [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) · School zones, yellow boxes, chevrons and bus lanes | Multiple choice 13/14. Q9 missed. Both waiting points correct. Follow-up pending on non-scheduled buses and whose path each marking keeps clear. |
 
 ## Review queue
 
+- Timed bus lanes · Quiz 8C Q9 missed the non-scheduled bus exception. Recheck whether the vehicle may drive along the lane and where it may stop for passengers.
 - Stop line and traffic signals · Quiz 8A Q3 was corrected in the follow-up. Quiz 8B Q12 correctly checked the response to green when the exit is blocked. Include this topic in later cumulative review.
 - Long-vehicle markings · Quiz 8A Q10 correctly rechecked the reflector count and placement. Include in later cumulative review.
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.

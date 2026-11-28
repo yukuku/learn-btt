@@ -120,4 +120,18 @@ Choose one answer per question. Reply with **14 letters in order** and your answ
 
 **Reasoning check.** Both yellow areas are empty. In the first picture, your lane just beyond the box is blocked by a queue. In the second, a bus indicates that it is about to leave the bay. In each picture, where do you wait and whose path are you keeping clear?
 
+## Follow-up
+
+![A yellow line along the edge of the kerbside lane. It is solid next to the word BUS and broken near the side road.](part-day-bus-lane.png)
+
+**1.** It is 8 am on an ordinary Tuesday. A non-scheduled factory bus wants to travel along the continuous section and then let workers out there. What may its driver do about each part of that plan?
+
+![A yellow rectangle with diagonal yellow lines spans the mouth of a side road at the left lane of the main road.](junction-yellow-box.png)
+
+**2.** You wait before this box because there is no room in your lane beyond it. Which traffic movement could your car block if you rolled forward into the box?
+
+![From right to left, the diagram shows two BUS legends with outlined triangles, a white double dashed marking across the lane, and a yellow box with a curved arrow beside the end of the bus bay.](bus-priority-box.png)
+
+**3.** A bus in the bay indicates that it is pulling out. Why does it need the space beyond the white Bus Give-Way Line even though the yellow area is still empty?
+
 [Back to Lesson 8C](lesson.md)
