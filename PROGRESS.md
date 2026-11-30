@@ -2,7 +2,7 @@
 
 ## Active checkpoint
 
-Updated 28 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
+Updated 30 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
 
 Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. At No Waiting, the learner declined to wait and identified immediate pickup. At No Stopping, the learner stopped for a pedestrian already using the zebra crossing despite there being no vehicle ahead.
 
@@ -38,7 +38,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 8C · School zones, yellow boxes, chevrons and bus lanes](lessons/08c-school-zones-and-bus-lanes/lesson.md) is complete. [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) scored **13/14** (C A B B A C B C C C A B A C), with no guesses marked. Q9 was the only miss. Both waiting points in the initial reasoning check were correct. In the follow-up, the learner correctly allowed a non-scheduled factory bus to use a timed bus lane for travel and identified the need for a separate lawful drop-off. Feedback clarified that the bus-lane rule itself requires a point outside the lane and that other stopping rules still apply there. The learner identified the side-road traffic and the need to separate the bus's path from ordinary traffic. Feedback specified that leaving the area clear gives the bus room to swing out of the bay.
 
-[Lesson 8D · Crossings, direction arrows and merging](lessons/08d-crossings-and-road-arrows/lesson.md) is ready. Resume with [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) and the reasoning check if the learner has read the lesson. It covers printed pp. 42–43, including white zigzags, advance crossing markings, dashed crossing lines, right-turn pockets, traffic calming and the lane direction and alternating merge arrows. Mark both pages complete after the quiz and any corrections. Continue with the traffic lights starting on printed p. 44. The detailed yellow-box turning cases remain scheduled for printed pp. 54–55.
+[Lesson 8D · Crossings, direction arrows and merging](lessons/08d-crossings-and-road-arrows/lesson.md) is complete. [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) scored **13/13** (C A B B A C B A B C A C B), with no guesses marked. The learner correctly explained that creeping past a van stopped at a zebra crossing risks hitting a person crossing, and that the stop line leaves space between the vehicle and pedestrians. Q13 correctly rechecked the non-scheduled bus rule after the Quiz 8C follow-up.
+
+[Lesson 9A · Traffic lights and road studs](lessons/09a-traffic-lights/lesson.md) is ready. Resume with [Quiz 9A](lessons/09a-traffic-lights/quiz.md) and its reasoning check if the learner has read the lesson. It covers printed pp. 44–46, including circular and directional signals, flickering green arrows, flashing amber versus advance warning lamps, the green B, and intelligent road studs. Mark those pages complete after the quiz and any corrections. Continue with police officers' signals on printed p. 47. The detailed yellow-box turning cases remain scheduled for printed pp. 54–55.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -62,10 +64,11 @@ After each study exchange, update this file with the result, open review items, 
 | 28 Nov 2026 | [Quiz 8A](lessons/08a-markings-across-road/quiz.md) · Markings across the road | Multiple choice 10/11. Q3 missed. Stop-versus-give-way reasoning and both mixed recalls correct. Stop-line follow-up correct on all three points. |
 | 28 Nov 2026 | [Quiz 8B](lessons/08b-markings-along-road/quiz.md) · Markings along the road | Multiple choice 13/13. Reasoning on double solid yellow versus double yellow zigzags correct. Green signal with a blocked junction correctly rechecked. |
 | 28 Nov 2026 | [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) · School zones, yellow boxes, chevrons and bus lanes | Multiple choice 13/14. Q9 missed. Both waiting points correct. Follow-up correct on non-scheduled buses and the purpose of the two markings. |
+| 30 Nov 2026 | [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) · Crossings, direction arrows and merging | Multiple choice 13/13. Both crossing rationales correct. Non-scheduled bus exception correctly rechecked. |
 
 ## Review queue
 
-- Timed bus lanes · Quiz 8C Q9 was corrected in the follow-up. Quiz 8D rechecks the travel and passenger drop-off distinction in a full-day bus lane.
+- Timed bus lanes · Quiz 8C Q9 was corrected in the follow-up. Quiz 8D Q13 correctly rechecked the travel and passenger drop-off distinction in a full-day bus lane on a later day. Include it in cumulative review.
 - Stop line and traffic signals · Quiz 8A Q3 was corrected in the follow-up. Quiz 8B Q12 correctly checked the response to green when the exit is blocked. Include this topic in later cumulative review.
 - Long-vehicle markings · Quiz 8A Q10 correctly rechecked the reflector count and placement. Include in later cumulative review.
 - Bus-stop clearance · Quiz 5B Q1 rechecked the Quiz 5A guess correctly. Include the independent 9 m clearance in a later cumulative review.
