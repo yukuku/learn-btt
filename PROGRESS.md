@@ -2,7 +2,7 @@
 
 ## Active checkpoint
 
-Updated 30 November 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
+Updated 2 December 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
 
 Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. At No Waiting, the learner declined to wait and identified immediate pickup. At No Stopping, the learner stopped for a pedestrian already using the zebra crossing despite there being no vehicle ahead.
 
@@ -40,7 +40,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 8D · Crossings, direction arrows and merging](lessons/08d-crossings-and-road-arrows/lesson.md) is complete. [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) scored **13/13** (C A B B A C B A B C A C B), with no guesses marked. The learner correctly explained that creeping past a van stopped at a zebra crossing risks hitting a person crossing, and that the stop line leaves space between the vehicle and pedestrians. Q13 correctly rechecked the non-scheduled bus rule after the Quiz 8C follow-up.
 
-[Lesson 9A · Traffic lights and road studs](lessons/09a-traffic-lights/lesson.md) is ready. Resume with [Quiz 9A](lessons/09a-traffic-lights/quiz.md) and its reasoning check if the learner has read the lesson. It covers printed pp. 44–46, including circular and directional signals, flickering green arrows, flashing amber versus advance warning lamps, the green B, and intelligent road studs. Mark those pages complete after the quiz and any corrections. Continue with police officers' signals on printed p. 47. The detailed yellow-box turning cases remain scheduled for printed pp. 54–55.
+[Lesson 9A · Traffic lights and road studs](lessons/09a-traffic-lights/lesson.md) is complete. [Quiz 9A](lessons/09a-traffic-lights/quiz.md) scored **15/15** (B A C A C B C A B B C A A C B), with no guesses marked. The learner correctly explained stopping before the line for the steady amber arrow and slowing in readiness for the actual signal at the advance warning assembly. Feedback reinforced that the right-turn arrow applies to the turn while the circular green governs the through movement in that example. Q15 correctly rechecked the alternating merge.
+
+[Lesson 9B · Police and hand signals](lessons/09b-police-and-hand-signals/lesson.md) is ready. Resume with [Quiz 9B](lessons/09b-police-and-hand-signals/quiz.md) and the reasoning check if the learner has read the lesson. This block covers printed pp. 47–49 in one lesson and checks all six officer poses and four driver and rider hand signals. Mark the block complete after grading. Continue with keeping left, lane discipline, overtaking, road-hogging, and speed limits from printed p. 50. The detailed yellow-box turning cases remain scheduled for printed pp. 54–55.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -65,6 +67,7 @@ After each study exchange, update this file with the result, open review items, 
 | 28 Nov 2026 | [Quiz 8B](lessons/08b-markings-along-road/quiz.md) · Markings along the road | Multiple choice 13/13. Reasoning on double solid yellow versus double yellow zigzags correct. Green signal with a blocked junction correctly rechecked. |
 | 28 Nov 2026 | [Quiz 8C](lessons/08c-school-zones-and-bus-lanes/quiz.md) · School zones, yellow boxes, chevrons and bus lanes | Multiple choice 13/14. Q9 missed. Both waiting points correct. Follow-up correct on non-scheduled buses and the purpose of the two markings. |
 | 30 Nov 2026 | [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) · Crossings, direction arrows and merging | Multiple choice 13/13. Both crossing rationales correct. Non-scheduled bus exception correctly rechecked. |
+| 2 Dec 2026 | [Quiz 9A](lessons/09a-traffic-lights/quiz.md) · Traffic lights and road studs | Multiple choice 15/15. Both actions in the reasoning check correct. Alternating merge recall correct. |
 
 ## Review queue
 
