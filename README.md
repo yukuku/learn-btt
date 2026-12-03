@@ -28,6 +28,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 8D · Crossings, direction arrows and merging | [Lesson 8D](lessons/08d-crossings-and-road-arrows/lesson.md) | [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) |
 | 9A · Traffic lights and road studs | [Lesson 9A](lessons/09a-traffic-lights/lesson.md) | [Quiz 9A](lessons/09a-traffic-lights/quiz.md) |
 | 9B · Police and hand signals | [Lesson 9B](lessons/09b-police-and-hand-signals/lesson.md) | [Quiz 9B](lessons/09b-police-and-hand-signals/quiz.md) |
+| 10 · Lane discipline, overtaking, junctions and roundabouts | [Lesson 10](lessons/10-lane-discipline-and-junctions/lesson.md) | [Quiz 10](lessons/10-lane-discipline-and-junctions/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
