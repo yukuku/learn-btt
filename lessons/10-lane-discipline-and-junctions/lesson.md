@@ -1,6 +1,6 @@
 # Lesson 10 · Lane discipline, overtaking, junctions and roundabouts
 
-**Handbook coverage** · Printed pages 50–53, paragraphs 62–90
+**Handbook coverage** · Printed pages 50–53, paragraphs 62–90 · [Illustrated glossary](../glossary/lesson.md)
 
 **Recall.** Your own light is green and a police officer directing traffic signals you to stop. Which instruction do you follow?
 

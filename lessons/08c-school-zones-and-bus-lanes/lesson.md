@@ -1,5 +1,7 @@
 # Lesson 8C · School zones, yellow boxes, chevrons and bus lanes
 
+**Word help** · [Bus terms and yellow boxes](../glossary/lesson.md#bus-terms-and-yellow-boxes)
+
 **Recall from Lesson 8B.** Your passenger is at the kerb and ready to board. The kerb has double yellow zigzags. Can you pull over for an immediate pickup?
 
 <details>
