@@ -44,7 +44,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 9B · Police and hand signals](lessons/09b-police-and-hand-signals/lesson.md) is complete. [Quiz 9B](lessons/09b-police-and-hand-signals/quiz.md) scored **9/9** (B A C B A C B A C), with no guesses marked. The learner correctly read the cyclist's left-turn signal and explained that the officer's permission still requires checking other road users before turning.
 
-[Lesson 10 · Lane discipline, overtaking, junctions and roundabouts](lessons/10-lane-discipline-and-junctions/lesson.md) is ready. Resume with [Quiz 10](lessons/10-lane-discipline-and-junctions/quiz.md) and its reasoning check if the learner has read the lesson. This block covers printed pp. 50–53 and paragraphs 62–90, including keep-left rules, lane selection, road-hogging, overtaking and speed limits, uncontrolled junctions, turn position, and roundabouts. Continue with expressways, the detailed yellow-box turning cases, and U-turns on printed pp. 54–56 after grading.
+[Lesson 10 · Lane discipline, overtaking, junctions and roundabouts](lessons/10-lane-discipline-and-junctions/lesson.md) is complete. [Quiz 10](lessons/10-lane-discipline-and-junctions/quiz.md) scored **11/11** (A C B A C B A C B A C), with no guesses marked. The learner correctly explained that a vehicle to the right can be outside the mirror's view. Feedback supplied the other part of the reasoning check. Before returning left, the mirror helps verify that the passed vehicle is far enough behind for a safe return. Q4 correctly checked both parts of the overtaking sequence. Quiz 11 rechecks the return clearance.
+
+[Lesson 11 · Expressways, yellow boxes, U-turns and parking](lessons/11-expressways-yellow-boxes-and-parking/lesson.md) is ready. Resume with [Quiz 11](lessons/11-expressways-yellow-boxes-and-parking/quiz.md) and the reasoning check if the learner has read the lesson. It covers printed pp. 54–56, paragraphs 91–101, including all three yellow-box situations, stopping and parking restrictions, distances, and the breakdown procedure. After grading, continue from printed pp. 57–59 with restraints, lights and the remaining traffic regulations.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -71,6 +73,7 @@ After each study exchange, update this file with the result, open review items, 
 | 30 Nov 2026 | [Quiz 8D](lessons/08d-crossings-and-road-arrows/quiz.md) · Crossings, direction arrows and merging | Multiple choice 13/13. Both crossing rationales correct. Non-scheduled bus exception correctly rechecked. |
 | 2 Dec 2026 | [Quiz 9A](lessons/09a-traffic-lights/quiz.md) · Traffic lights and road studs | Multiple choice 15/15. Both actions in the reasoning check correct. Alternating merge recall correct. |
 | 3 Dec 2026 | [Quiz 9B](lessons/09b-police-and-hand-signals/quiz.md) · Police and hand signals | Multiple choice 9/9. Both reasoning points correct. |
+| 3 Dec 2026 | [Quiz 10](lessons/10-lane-discipline-and-junctions/quiz.md) · Lane discipline, overtaking, junctions and roundabouts | Multiple choice 11/11. Blind-spot reasoning correct. Feedback added the purpose of the mirror check before returning left. |
 
 ## Review queue
 

@@ -30,6 +30,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 9A · Traffic lights and road studs | [Lesson 9A](lessons/09a-traffic-lights/lesson.md) | [Quiz 9A](lessons/09a-traffic-lights/quiz.md) |
 | 9B · Police and hand signals | [Lesson 9B](lessons/09b-police-and-hand-signals/lesson.md) | [Quiz 9B](lessons/09b-police-and-hand-signals/quiz.md) |
 | 10 · Lane discipline, overtaking, junctions and roundabouts | [Lesson 10](lessons/10-lane-discipline-and-junctions/lesson.md) | [Quiz 10](lessons/10-lane-discipline-and-junctions/quiz.md) |
+| 11 · Expressways, yellow boxes, U-turns and parking | [Lesson 11](lessons/11-expressways-yellow-boxes-and-parking/lesson.md) | [Quiz 11](lessons/11-expressways-yellow-boxes-and-parking/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
