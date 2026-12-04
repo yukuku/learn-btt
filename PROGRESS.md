@@ -2,7 +2,7 @@
 
 ## Active checkpoint
 
-Updated 3 December 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
+Updated 4 December 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
 
 Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. At No Waiting, the learner declined to wait and identified immediate pickup. At No Stopping, the learner stopped for a pedestrian already using the zebra crossing despite there being no vehicle ahead.
 
@@ -46,7 +46,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 10 · Lane discipline, overtaking, junctions and roundabouts](lessons/10-lane-discipline-and-junctions/lesson.md) is complete. [Quiz 10](lessons/10-lane-discipline-and-junctions/quiz.md) scored **11/11** (A C B A C B A C B A C), with no guesses marked. The learner correctly explained that a vehicle to the right can be outside the mirror's view. Feedback supplied the other part of the reasoning check. Before returning left, the mirror helps verify that the passed vehicle is far enough behind for a safe return. Q4 correctly checked both parts of the overtaking sequence. Quiz 11 rechecks the return clearance.
 
-[Lesson 11 · Expressways, yellow boxes, U-turns and parking](lessons/11-expressways-yellow-boxes-and-parking/lesson.md) is ready. Resume with [Quiz 11](lessons/11-expressways-yellow-boxes-and-parking/quiz.md) and the reasoning check if the learner has read the lesson. It covers printed pp. 54–56, paragraphs 91–101, including all three yellow-box situations, stopping and parking restrictions, distances, and the breakdown procedure. After grading, continue from printed pp. 57–59 with restraints, lights and the remaining traffic regulations.
+[Lesson 11 · Expressways, yellow boxes, U-turns and parking](lessons/11-expressways-yellow-boxes-and-parking/lesson.md) is complete. [Quiz 11](lessons/11-expressways-yellow-boxes-and-parking/quiz.md) scored **12/12** (B A C B A C B C A B C A), with no guesses marked. The learner correctly explained that positions X obstruct other traffic and positions A, B and C in that diagram leave it clear. The learner also identified the risk of conflict with oncoming traffic as the lights change. Feedback made the timing explicit. A vehicle that entered on green may still be crossing, so let it clear and finish the turn as soon as it is safe. Q12 correctly rechecked the clearance needed before returning left after a pass.
+
+[Lesson 12 · Restraints, lights and driver responsibilities](lessons/12-restraints-lights-and-driver-rules/lesson.md) is ready. Resume with [Quiz 12](lessons/12-restraints-lights-and-driver-rules/quiz.md) and its reasoning check if the learner has read the lesson. The lesson covers printed pp. 57–59, paragraphs 102–128. It teaches the phone-holding rule in force from 1 December 2026 and uses the current SPF seat-belt composition amounts. Alcohol limits in force on 4 December 2026 are distinct from the lower limits announced for early 2027. Check the commencement date for later exam preparation. After grading, continue from printed pp. 60–62 on moving off, mirrors, following distance and reversing. [MHA commencement update](https://www.mha.gov.sg/media-room/newsroom/commencement-of-amendments-to-the-road-traffic-act/)
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -74,6 +76,7 @@ After each study exchange, update this file with the result, open review items, 
 | 2 Dec 2026 | [Quiz 9A](lessons/09a-traffic-lights/quiz.md) · Traffic lights and road studs | Multiple choice 15/15. Both actions in the reasoning check correct. Alternating merge recall correct. |
 | 3 Dec 2026 | [Quiz 9B](lessons/09b-police-and-hand-signals/quiz.md) · Police and hand signals | Multiple choice 9/9. Both reasoning points correct. |
 | 3 Dec 2026 | [Quiz 10](lessons/10-lane-discipline-and-junctions/quiz.md) · Lane discipline, overtaking, junctions and roundabouts | Multiple choice 11/11. Blind-spot reasoning correct. Feedback added the purpose of the mirror check before returning left. |
+| 4 Dec 2026 | [Quiz 11](lessons/11-expressways-yellow-boxes-and-parking/quiz.md) · Expressways, yellow boxes, U-turns and parking | Multiple choice 12/12. Obstruction reasoning correct. Feedback clarified that oncoming vehicles may still be in the junction after red. Return clearance recall correct. |
 
 ## Review queue
 

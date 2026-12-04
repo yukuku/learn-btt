@@ -26,8 +26,8 @@ The learner is preparing for Class 3A. The standard BTT scope is shared with Cla
 - [x] pp. 44–46 · Traffic lights and signals on the road. [Lesson 9A](lessons/09a-traffic-lights/lesson.md).
 - [x] pp. 47–49 · Signals from police officers and hand signals. [Lesson 9B](lessons/09b-police-and-hand-signals/lesson.md).
 - [x] pp. 50–53 · Keeping left, lane discipline, overtaking, road-hogging, speed limits, junctions and roundabouts. [Lesson 10](lessons/10-lane-discipline-and-junctions/lesson.md).
-- [ ] pp. 54–56 · Expressways, yellow-box junctions, U-turns, stopping, parking and breakdowns. [Lesson 11](lessons/11-expressways-yellow-boxes-and-parking/lesson.md).
-- [ ] pp. 57–59 · Restraints, lights, alcohol, light goods vehicles, height limits, and mobile devices.
+- [x] pp. 54–56 · Expressways, yellow-box junctions, U-turns, stopping, parking and breakdowns. [Lesson 11](lessons/11-expressways-yellow-boxes-and-parking/lesson.md).
+- [ ] pp. 57–59 · Restraints, lights, alcohol, light goods vehicles, height limits, and mobile devices. [Lesson 12](lessons/12-restraints-lights-and-driver-rules/lesson.md).
 - [ ] pp. 60–62 · Moving off, mirrors and signals, driving along, tailgating, safe following distance, the three-second rule, stopping distance, and reversing.
 - [ ] pp. 62–70 · Pedestrians and cyclists, emergency vehicles, general and defensive driving, traffic-light junctions, and roadworthiness.
 - [ ] pp. 71–72 · Car exterior, dashboard, and controls.

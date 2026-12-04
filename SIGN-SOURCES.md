@@ -50,7 +50,7 @@ The source pages for the two railway signs describe historical designs. Both pic
 
 ## Traffic Police handbook crops
 
-The additional Lesson 5A charts and most figures from Lessons 5B–11 use crops from *Basic Theory of Driving*. Some charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
+The additional Lesson 5A charts and most figures from Lessons 5B–12 use crops from *Basic Theory of Driving*. Some charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
 
 - Bus terminus, bus stop, taxi stop, taxi stand and timed bus-lane signs. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
 - Three turning lanes ahead, four waiting lanes ahead, and exclusive and shared left-turn lanes. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
@@ -71,6 +71,8 @@ The additional Lesson 5A charts and most figures from Lessons 5B–11 use crops 
 - Road diagrams for lane selection, the overtaking sequence, uncontrolled-junction priority, front and rear wheel paths on a turn, and roundabout lane guidance. [Handbook, printed p. 50](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=51) · [Printed p. 51](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=52) · [Printed p. 52](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=53) · [Printed p. 53](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=54)
 - The three yellow-box layouts, signed U-turn, and six-metre parking-zone diagram are crops from *Basic Theory of Driving*. [Printed p. 54](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=55) · [Printed p. 55](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=56) · [Printed p. 56](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=57)
 - The expressway breakdown diagram is cropped from *Final Theory of Driving*. The bus-stop and hydrant distance diagram is an original teaching illustration based on LTA’s measurements. [Final Theory, printed p. 103](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/FT-ENG-2126-Revised.pdf#page=104) · [LTA parking guidance](https://onemotoring.lta.gov.sg/content/onemotoring/home/owning/ongoing-car-costs/parking.html)
+- The seat-belt artwork and the night-driving, oncoming-traffic and following-traffic diagrams are crops from *Basic Theory of Driving*. [Handbook, printed p. 57](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=58)
+- The lorry deck and overhead clearance diagrams are original teaching illustrations based on the handbook and LTA guidance. [Handbook, printed p. 58](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=59) · [LTA commercial vehicle rules](https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/commercial-vehicles.html)
 
 ## Illustrated glossary
 
