@@ -31,8 +31,8 @@ The learner is preparing for Class 3A. The standard BTT scope is shared with Cla
 - [x] pp. 60–62, §§129–142 · Moving off, mirrors and signals, driving along, tailgating, safe following distance, the three-second rule, stopping distance, and reversing. [Lesson 13](lessons/13-following-distance-and-reversing/lesson.md).
 - [x] pp. 62–64, §§143–173 · Pedestrians, cyclists, emergency vehicles and general safe driving. [Lesson 14](lessons/14-sharing-the-road/lesson.md).
 - [ ] pp. 65–70, §§174–209 · Defensive driving, traffic-light junctions and roadworthiness. [Lesson 15](lessons/15-defensive-driving-and-roadworthiness/lesson.md).
-- [ ] pp. 71–72 · Car exterior, dashboard, and controls.
-- [ ] pp. 73–77 · Work zones and signs, Friendly Streets, School Zones, Silver Zones, and tunnel driving.
+- [ ] pp. 71–74, §§209(j)–223 · Car exterior, dashboard, driving controls, work-zone signs and temporary road layouts. [Lesson 16](lessons/16-car-controls-and-work-zones/lesson.md).
+- [ ] pp. 75–77 · Friendly Streets, School Zones, Silver Zones, and tunnel driving.
 - [ ] pp. 78–79 · Autonomous vehicles on trial and electric motorcycles.
 
 ### Parts A and C

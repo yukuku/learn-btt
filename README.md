@@ -35,6 +35,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 13 · Moving off, following distance and reversing | [Lesson 13](lessons/13-following-distance-and-reversing/lesson.md) | [Quiz 13](lessons/13-following-distance-and-reversing/quiz.md) |
 | 14 · Sharing the road and driving considerately | [Lesson 14](lessons/14-sharing-the-road/lesson.md) | [Quiz 14](lessons/14-sharing-the-road/quiz.md) |
 | 15 · Defensive driving and roadworthiness | [Lesson 15](lessons/15-defensive-driving-and-roadworthiness/lesson.md) | [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) |
+| 16 · Car parts, controls and work zones | [Lesson 16](lessons/16-car-controls-and-work-zones/lesson.md) | [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
