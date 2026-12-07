@@ -28,7 +28,7 @@ The learner is preparing for Class 3A. The standard BTT scope is shared with Cla
 - [x] pp. 50–53 · Keeping left, lane discipline, overtaking, road-hogging, speed limits, junctions and roundabouts. [Lesson 10](lessons/10-lane-discipline-and-junctions/lesson.md).
 - [x] pp. 54–56 · Expressways, yellow-box junctions, U-turns, stopping, parking and breakdowns. [Lesson 11](lessons/11-expressways-yellow-boxes-and-parking/lesson.md).
 - [ ] pp. 57–59 · Restraints, lights, alcohol, light goods vehicles, height limits, and mobile devices. [Lesson 12](lessons/12-restraints-lights-and-driver-rules/lesson.md).
-- [ ] pp. 60–62 · Moving off, mirrors and signals, driving along, tailgating, safe following distance, the three-second rule, stopping distance, and reversing.
+- [ ] pp. 60–62, §§129–142 · Moving off, mirrors and signals, driving along, tailgating, safe following distance, the three-second rule, stopping distance, and reversing. [Lesson 13](lessons/13-following-distance-and-reversing/lesson.md).
 - [ ] pp. 62–70 · Pedestrians and cyclists, emergency vehicles, general and defensive driving, traffic-light junctions, and roadworthiness.
 - [ ] pp. 71–72 · Car exterior, dashboard, and controls.
 - [ ] pp. 73–77 · Work zones and signs, Friendly Streets, School Zones, Silver Zones, and tunnel driving.
