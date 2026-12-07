@@ -50,7 +50,7 @@ The source pages for the two railway signs describe historical designs. Both pic
 
 ## Traffic Police handbook crops
 
-The additional Lesson 5A charts and most figures from Lessons 5B–13 use crops from *Basic Theory of Driving*. Some charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
+The additional Lesson 5A charts and most figures from Lessons 5B–14 use crops from *Basic Theory of Driving*. Some charts add labels or quiz numbers below the cropped figures. Original artwork © Singapore Traffic Police. These excerpts are included for personal study in this private repository.
 
 - Bus terminus, bus stop, taxi stop, taxi stand and timed bus-lane signs. [Handbook, printed p. 21](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=22)
 - Three turning lanes ahead, four waiting lanes ahead, and exclusive and shared left-turn lanes. [Handbook, printed p. 22](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=23)
@@ -74,6 +74,7 @@ The additional Lesson 5A charts and most figures from Lessons 5B–13 use crops 
 - The seat-belt artwork and the night-driving, oncoming-traffic and following-traffic diagrams are crops from *Basic Theory of Driving*. [Handbook, printed p. 57](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=58)
 - The lorry deck and overhead clearance diagrams are original teaching illustrations based on the handbook and LTA guidance. [Handbook, printed p. 58](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=59) · [LTA commercial vehicle rules](https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/commercial-vehicles.html)
 - The approximate stopping-distance chart is a crop from *Basic Theory of Driving*. The reversing diagram is an original illustration of the side-road rule. [Handbook, printed p. 61](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=62) · [Printed p. 62](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=63)
+- The STOP CHILDREN sign and flooded-road photo are crops from *Basic Theory of Driving*. The passing-clearance and emergency-vehicle illustrations are original teaching diagrams based on the handbook. [Printed p. 10](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=11) · [Printed p. 62](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=63) · [Printed p. 65](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=66)
 
 ## Illustrated glossary
 
