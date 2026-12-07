@@ -92,4 +92,10 @@ Choose one answer per question. Send **12 letters in order** and your reasoning 
 
 **Reasoning check.** On an unlit road, high beam helps you see farther. Why dip your headlights when you are following the blue car in this picture, and how should you adjust your driving when you can see less far ahead?
 
+## Follow-up
+
+![A red car follows a blue one, with its dipped lights directed onto the road.](dip-when-following.png)
+
+You catch up to the blue car on an unlit road. Nobody is approaching from the opposite direction. Which beam should you use, what problem does this prevent for the driver ahead, and how should you adjust your speed if you can see less far ahead?
+
 [Back to Lesson 12](lesson.md)
