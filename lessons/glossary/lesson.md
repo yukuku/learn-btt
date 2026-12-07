@@ -1,8 +1,8 @@
 # Illustrated BTT glossary
 
-Look up a word as you read a lesson or quiz. Each picture shows where to look for the things described beneath it.
+Look up a word or phrase as you read a lesson or quiz. The examples and pictures show what it means on the road or in a car.
 
-[Parts of a road](#parts-of-a-road) · [Junctions and islands](#junctions-and-islands) · [Marks and crossings](#marks-and-crossings) · [Bus terms and yellow boxes](#bus-terms-and-yellow-boxes) · [Moving in traffic](#moving-in-traffic) · [Stopping and parking](#stopping-and-parking)
+[Parts of a road](#parts-of-a-road) · [Junctions and islands](#junctions-and-islands) · [Marks and crossings](#marks-and-crossings) · [Bus terms and yellow boxes](#bus-terms-and-yellow-boxes) · [Moving in traffic](#moving-in-traffic) · [Stopping and parking](#stopping-and-parking) · [Vision and grip](#vision-and-grip) · [Car parts and checks](#car-parts-and-checks) · [Road works](#road-works)
 
 ## Parts of a road
 
@@ -125,6 +125,11 @@ Look up a word as you read a lesson or quiz. Each picture shows where to look fo
 - **Bus terminus** · A place where a bus service starts or ends. The blue sign in the top left says **Bus Terminus**.
 - **Omnibus** · A bus licensed for a scheduled service where passengers pay their own fares. A regular public bus is an example. The bus symbol is in the top-right picture. [Lesson 5A bus terms](../05a-information-signs/lesson.md#2-identify-who-can-use-the-facility)
 
+### Board and alight
+
+- **Board** · Get into or onto a vehicle as a passenger. If children are boarding a bus, they are getting on.
+- **Alight** · Get out of or off a vehicle. If children are alighting from a bus, they are getting off. [Handbook, printed p. 60](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=61)
+
 ### Junction yellow box
 
 ![A yellow rectangle with an X across it marks the mouth of a side road.](../08c-school-zones-and-bus-lanes/junction-yellow-box.png)
@@ -132,6 +137,26 @@ Look up a word as you read a lesson or quiz. Each picture shows where to look fo
 - **Junction yellow box** · The yellow area with crossed lines where roads meet. It keeps a path open for other traffic. If you are going straight and have no room beyond it, wait before the box. The **X** in this example and the **curved arrow** in the bus box above show two different purposes. [Lesson 8C junction yellow boxes](../08c-school-zones-and-bus-lanes/lesson.md#junction-yellow-boxes)
 
 ## Moving in traffic
+
+### Pulls away, pulls out and pulls over
+
+- **Pull away** or **move off** · Start moving from a stopped position. If the car ahead **pulls away** when the light turns green, it has started moving forward.
+- **Pull out** · Move out from the roadside, a parking space or behind another vehicle into a traffic lane. For example, a bus pulling out of its bay is joining the traffic lane.
+- **Pull in** · Move into a space beside the traffic lane. For example, a bus pulls in to its bay to let passengers get on or off.
+- **Pull over** · Move to the side of the road and stop somewhere safe. [Moving off in Lesson 13](../13-following-distance-and-reversing/lesson.md#move-off-only-when-there-is-room) · [Handbook, printed p. 62](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=63)
+
+### Beating the lights
+
+![Two cars wait at a junction. The first is behind the stop line.](../15-defensive-driving-and-roadworthiness/stopped-at-the-lights.png)
+
+- **Beat the lights** or **beating the lights** · Rush to get through a junction as the light is about to turn red or has just turned red. **Give way to vehicles beating the lights** means let them pass before you move. For example, if your light turns green while a car is crossing in front of you, wait until it has passed and your path is clear. [Handbook, printed p. 70](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=71)
+
+### Proceed, inch forward, weave and straddle
+
+- **Proceed** · Go ahead. **Proceed when safe** means check that your path is clear before moving.
+- **Inch forward** · Move forward very slowly by a small amount. At a red light, keep the car still behind the stop line.
+- **Weave** · Move repeatedly from side to side to get around people or vehicles.
+- **Straddle lanes** · Drive with the lane line underneath the vehicle, so part of the vehicle is in each lane. [Handbook, printed p. 63](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=64) · [Stopping and moving off, printed p. 70](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=71)
 
 ### Slip road, accelerating lane and decelerating lane
 
@@ -170,8 +195,69 @@ Look up a word as you read a lesson or quiz. Each picture shows where to look fo
 
 ![One yellow zigzag and two yellow zigzags are shown along the kerb.](../08b-markings-along-road/zigzag-yellow-kerb-lines.png)
 
+- **Stationary** · Staying in one place. A car waiting at a red light is stationary even if its engine is on.
 - **Stop** · Bring the vehicle to a halt, even briefly. Pulling over for a quick drop-off is a stop. Double yellow zigzags prohibit that kind of stop.
 - **Wait** · Stay in place for something to happen. Sitting at the kerb until your passenger arrives is waiting.
 - **Park** · Leave a vehicle in a place, or stay there while waiting. Waiting for a passenger can count as parking even with the engine running. Double solid yellow lines prohibit parking, with an exception for immediate passenger pickup or drop-off where safe and otherwise permitted. [Lesson 8B kerb markings](../08b-markings-along-road/lesson.md#solid-yellow-lines-by-the-kerb) · [LTA parking guidance](https://onemotoring.lta.gov.sg/content/onemotoring/home/owning/ongoing-car-costs/parking.html)
+
+## Vision and grip
+
+### Sun visor, glare and dipped headlights
+
+![Low sunlight shines through the front window of a car.](../15-defensive-driving-and-roadworthiness/sun-glare.png)
+
+- **Sun visor** · The flap above the front window that you can fold down to shade your eyes from the sun.
+- **Glare** · Bright light that makes it hard to see. It can come from the sun, a reflection or another vehicle’s lights.
+- **Dazzle** · Make it hard for someone to see for a short time by shining a bright light towards their eyes. High beam can dazzle the driver ahead by reflecting off their mirrors. [Handbook, printed p. 57](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=58) · [Daylight glare](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=67)
+
+![A car follows another at night with its headlight beam pointing down at the road.](../12-restraints-lights-and-driver-rules/dip-when-following.png)
+
+- **Dip your headlights** · Switch from high beam to low beam. The light is aimed lower so it is less likely to shine into someone’s eyes.
+- **Demister** · The car control that clears mist or fog from the glass so you can see through it. [Lesson 12 headlights](../12-restraints-lights-and-driver-rules/lesson.md#headlights-and-visibility) · [Lesson 15 rain and grip](../15-defensive-driving-and-roadworthiness/lesson.md#rain-grip-and-standing-water)
+
+### Ease off, skid and aquaplane
+
+![A car travels on a wet bend. Water under its tyres reduces contact with the road.](../15-defensive-driving-and-roadworthiness/aquaplaning.png)
+
+- **Ease off the accelerator** · Gradually lift your foot to press the pedal less.
+- **Grip** · How well the tyres hold onto the road.
+- **Skid** · Slide because the tyres lose grip. For example, the back of a car can slide sideways on a bend.
+- **Aquaplane** or **hydroplane** · Slide on a layer of water under the tyres. With less contact between the tyres and the road, steering and braking become harder. [Lesson 15 rain and grip](../15-defensive-driving-and-roadworthiness/lesson.md#rain-grip-and-standing-water)
+
+## Car parts and checks
+
+### Bonnet, boot and mirrors
+
+![Front of a red car with labels pointing to its cover over the engine, front window and side mirror.](../16-car-controls-and-work-zones/car-front.png)
+
+- **Bonnet** · The cover over the engine at the front of the car shown.
+- **Windscreen** · The large front window the driver looks through.
+- **Wing mirror** · A mirror on the outside of the car that lets you see to the side and behind. It is also called a side mirror.
+- **Boot** · The space for luggage at the back of the car. [Lesson 16 car parts](../16-car-controls-and-work-zones/lesson.md#1-the-outside-of-the-car)
+
+### Revving the engine and idling
+
+![A car dashboard with numbered instruments. Number 6 is the engine speed display.](../16-car-controls-and-work-zones/numbered-dashboard.png)
+
+- **Rev the engine** or **revving** · Make the engine spin faster by pressing the accelerator. The engine often gets louder. This can happen while the car is still. The handbook says to avoid revving while waiting at traffic lights.
+- **Engine revs** · How fast the engine is spinning. The **tachometer** or **rev counter** shows this in **rpm**, the number of turns the engine makes in one minute.
+- **Idling** · Leaving the engine running at its usual low speed while the car is stopped, without pressing the accelerator. [Handbook, printed p. 70](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=71) · [Idling guidance](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=87) · [Lesson 16 dashboard](../16-car-controls-and-work-zones/lesson.md#2-dashboard-gauges-and-lights)
+
+### Roadworthy, tyre tread and coolant
+
+![A tyre groove is marked for a depth check. Beside it is a coolant tank with High and Low marks.](../15-defensive-driving-and-roadworthiness/tyre-and-coolant-checks.png)
+
+- **Roadworthy** · In good enough condition to be driven safely. Working lights and tyres in good condition are part of that.
+- **Tyre tread** · The patterned outer surface of a tyre that touches the road. **Tread depth** is how deep the grooves in that pattern are.
+- **Coolant** · Liquid that carries heat away from the engine. The **coolant reservoir** is the tank with marks showing the correct level.
+- **Let the engine cool** · Switch the engine off and wait until it is fully cold. For a routine coolant check, an easy time is before the first drive of the day, after the car has been parked overnight. Keep the coolant cap closed while the engine is hot because hot liquid can spray out under pressure. [Handbook, printed p. 70](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=71) · [Lesson 15 car checks](../15-defensive-driving-and-roadworthiness/lesson.md#check-that-the-car-is-roadworthy)
+
+## Road works
+
+![A plan shows cones guiding traffic around a section closed off for road works.](../16-car-controls-and-work-zones/work-zone-layout.png)
+
+- **Taper** · A slanted line of cones that gradually narrows a lane or guides traffic sideways.
+- **Cordoned off** · Closed off by cones, tape or barriers. When a section is cordoned off for pedestrians, the barrier separates the walking space from traffic.
+- **Lateral shift** · A sideways move in the road layout. The cones or arrows guide you left or right around the work area. [Lesson 16 road works](../16-car-controls-and-work-zones/lesson.md#4-how-to-drive-through-road-works)
 
 [Back to lessons](../../README.md#lessons-and-quizzes) · [Artwork sources](../../SIGN-SOURCES.md)
