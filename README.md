@@ -34,6 +34,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 12 · Restraints, lights and driver responsibilities | [Lesson 12](lessons/12-restraints-lights-and-driver-rules/lesson.md) | [Quiz 12](lessons/12-restraints-lights-and-driver-rules/quiz.md) |
 | 13 · Moving off, following distance and reversing | [Lesson 13](lessons/13-following-distance-and-reversing/lesson.md) | [Quiz 13](lessons/13-following-distance-and-reversing/quiz.md) |
 | 14 · Sharing the road and driving considerately | [Lesson 14](lessons/14-sharing-the-road/lesson.md) | [Quiz 14](lessons/14-sharing-the-road/quiz.md) |
+| 15 · Defensive driving and roadworthiness | [Lesson 15](lessons/15-defensive-driving-and-roadworthiness/lesson.md) | [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 
