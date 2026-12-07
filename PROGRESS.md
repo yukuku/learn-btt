@@ -52,7 +52,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 13 · Moving off, following distance and reversing](lessons/13-following-distance-and-reversing/lesson.md) is complete. [Quiz 13](lessons/13-following-distance-and-reversing/quiz.md) scored **11/11** (B A C A B C A B C A B), with no guesses marked. The learner explained that high beam can reflect in the mirrors of the car ahead and dazzle its driver. Feedback clarified that reducing speed shortens reaction distance at the same reaction time, and also shortens braking distance under the same conditions.
 
-[Lesson 14 · Sharing the road and driving considerately](lessons/14-sharing-the-road/lesson.md) is ready. Resume with [Quiz 14](lessons/14-sharing-the-road/quiz.md) and its reasoning check if the learner has read the lesson. It covers printed pp. 62–64, paragraphs 143–173, and rechecks reaction distance in Q12. [Lesson 15 · Defensive driving and roadworthiness](lessons/15-defensive-driving-and-roadworthiness/lesson.md) and [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) are prepared for after Quiz 14. They cover printed pp. 65–70, paragraphs 174–209. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
+[Lesson 14 · Sharing the road and driving considerately](lessons/14-sharing-the-road/lesson.md) is complete. [Quiz 14](lessons/14-sharing-the-road/quiz.md) scored **12/12** (C B A A C B A B C A B C), with no guesses marked. The learner correctly explained that the inside rear wheel turns closer to the kerb and can close the cyclist's gap even if the front of the car clears them. Feedback noted that staying behind before turning lets the cyclist clear the turning path. Q12 also correctly rechecked reaction distance at the same reaction time.
+
+[Lesson 15 · Defensive driving and roadworthiness](lessons/15-defensive-driving-and-roadworthiness/lesson.md) is ready. Resume with [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) and its reasoning check if the learner has read the lesson. It covers printed pp. 65–70, paragraphs 174–209, including adverse conditions, skids and ABS, traffic-light junctions, and vehicle checks. After grading, continue with the car exterior, dashboard and controls on printed pp. 71–72. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -83,11 +85,12 @@ After each study exchange, update this file with the result, open review items, 
 | 4 Dec 2026 | [Quiz 11](lessons/11-expressways-yellow-boxes-and-parking/quiz.md) · Expressways, yellow boxes, U-turns and parking | Multiple choice 12/12. Obstruction reasoning correct. Feedback clarified that oncoming vehicles may still be in the junction after red. Return clearance recall correct. |
 | 7 Dec 2026 | [Quiz 12](lessons/12-restraints-lights-and-driver-rules/quiz.md) · Restraints, lights and driver responsibilities | Multiple choice 11/12. Q2 missed. Dipped-headlight follow-up correct in Quiz 13. |
 | 7 Dec 2026 | [Quiz 13](lessons/13-following-distance-and-reversing/quiz.md) · Moving off, following distance and reversing | Multiple choice 11/11. Mirror-glare reasoning correct. Feedback clarified reaction time versus reaction distance. |
+| 7 Dec 2026 | [Quiz 14](lessons/14-sharing-the-road/quiz.md) · Sharing the road and driving considerately | Multiple choice 12/12. Cyclist clearance reasoning correct. Reaction distance correctly rechecked. |
 
 ## Review queue
 
 - Dipped headlights · Quiz 12 Q2 was corrected in Quiz 13 Q11 and the mirror-glare reasoning check. Include in cumulative review.
-- Reaction distance · Quiz 13 reasoning used shorter reaction time. Feedback explained that lower speed shortens the distance travelled in the same reaction time. Recheck in Quiz 14 Q12.
+- Reaction distance · Quiz 13 reasoning initially used shorter reaction time. Quiz 14 Q12 correctly rechecked that lower speed shortens the distance travelled in the same reaction time.
 - Timed bus lanes · Quiz 8C Q9 was corrected in the follow-up. Quiz 8D Q13 correctly rechecked the travel and passenger drop-off distinction in a full-day bus lane on a later day. Include it in cumulative review.
 - Stop line and traffic signals · Quiz 8A Q3 was corrected in the follow-up. Quiz 8B Q12 correctly checked the response to green when the exit is blocked. Include this topic in later cumulative review.
 - Long-vehicle markings · Quiz 8A Q10 correctly rechecked the reflector count and placement. Include in later cumulative review.
