@@ -54,9 +54,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 14 · Sharing the road and driving considerately](lessons/14-sharing-the-road/lesson.md) is complete. [Quiz 14](lessons/14-sharing-the-road/quiz.md) scored **12/12** (C B A A C B A B C A B C), with no guesses marked. The learner correctly explained that the inside rear wheel turns closer to the kerb and can close the cyclist's gap even if the front of the car clears them. Feedback noted that staying behind before turning lets the cyclist clear the turning path. Q12 also correctly rechecked reaction distance at the same reaction time.
 
-[Lesson 15 · Defensive driving and roadworthiness](lessons/15-defensive-driving-and-roadworthiness/lesson.md) is ready. Resume with [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) and its reasoning check if the learner has read the lesson. It covers printed pp. 65–70, paragraphs 174–209, including adverse conditions, skids and ABS, traffic-light junctions, and vehicle checks. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
+[Lesson 15 · Defensive driving and roadworthiness](lessons/15-defensive-driving-and-roadworthiness/lesson.md) is complete. [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) scored **14/14** (B A C A B C A B C A B C A B), with no guesses marked. The learner identified keeping space when moving off and described the moving gap in terms of three seconds. Feedback explained that the 2-second pause leaves room if the lead car stops again, and that the moving gap is timed between the two cars passing the same fixed point.
 
-[Lesson 16 · Car parts, controls and work zones](lessons/16-car-controls-and-work-zones/lesson.md) and [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) are ready for after Quiz 15. They cover printed pp. 71–74, including the exterior, dashboard, driving controls, work-zone layouts and signs, and safety trucks.
+[Lesson 16 · Car parts, controls and work zones](lessons/16-car-controls-and-work-zones/lesson.md) is ready. Resume with the lesson and then [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) and its reasoning check. It covers printed pp. 71–74, including the exterior, dashboard, driving controls, work-zone layouts and signs, and safety trucks. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -88,9 +88,11 @@ After each study exchange, update this file with the result, open review items, 
 | 7 Dec 2026 | [Quiz 12](lessons/12-restraints-lights-and-driver-rules/quiz.md) · Restraints, lights and driver responsibilities | Multiple choice 11/12. Q2 missed. Dipped-headlight follow-up correct in Quiz 13. |
 | 7 Dec 2026 | [Quiz 13](lessons/13-following-distance-and-reversing/quiz.md) · Moving off, following distance and reversing | Multiple choice 11/11. Mirror-glare reasoning correct. Feedback clarified reaction time versus reaction distance. |
 | 7 Dec 2026 | [Quiz 14](lessons/14-sharing-the-road/quiz.md) · Sharing the road and driving considerately | Multiple choice 12/12. Cyclist clearance reasoning correct. Reaction distance correctly rechecked. |
+| 7 Dec 2026 | [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) · Defensive driving and roadworthiness | Multiple choice 14/14. Gap rationale correct in principle. Feedback clarified the 2-second move-off pause and the fixed-point check for at least 3 seconds while following. |
 
 ## Review queue
 
+- Traffic-light queues and moving following gaps · Quiz 15 Q10–Q11 were correct. Include the 2 m stopped gap, the 2-second move-off pause, and the 3-second fixed-point check while following in a later mixed review.
 - Dipped headlights · Quiz 12 Q2 was corrected in Quiz 13 Q11 and the mirror-glare reasoning check. Include in cumulative review.
 - Reaction distance · Quiz 13 reasoning initially used shorter reaction time. Quiz 14 Q12 correctly rechecked that lower speed shortens the distance travelled in the same reaction time.
 - Timed bus lanes · Quiz 8C Q9 was corrected in the follow-up. Quiz 8D Q13 correctly rechecked the travel and passenger drop-off distinction in a full-day bus lane on a later day. Include it in cumulative review.
