@@ -4,6 +4,8 @@
 
 Use this page after Quiz 19. It brings together the rules you missed, guessed, or clarified during the course. Try the short checks before opening the answers. If a rule still feels uncertain, say what you would do and why, so we can check the reasoning.
 
+[CDC practice · Four illustrated explanations](cdc-four-questions.md)
+
 ## 1. Parking signs and bus lanes
 
 ![Two red signs show the times that the illustrated spaces are reserved for season parking.](../18-practical-motoring/season-parking-signs.png)

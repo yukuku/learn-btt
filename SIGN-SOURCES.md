@@ -87,6 +87,8 @@ The additional Lesson 5A charts and most figures from Lessons 5B–19 use crops 
 
 - The Mixed Review comparison of Ahead Only and One-Way Traffic uses the original Traffic Police handbook sign artwork with added letters. The other figures on the page reuse credited lesson artwork. [Printed p. 9](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=10) · [Printed p. 20](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=21)
 
+- The CDC practice review uses original junction and hazard diagrams. Its one-way junction drawing incorporates Traffic Police handbook crops of Turn Left Only, No Entry and One-Way Street. [Printed p. 9](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=10) · [Printed p. 11](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=12) · [Printed p. 20](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=21)
+
 ## Illustrated glossary
 
 - The glossary reuses the credited lesson images above. The diagrams for lane and carriageway, road edges, a pedestrian refuge, and the crest or brow of a hill are original teaching illustrations. [Keep-left and overtaking, printed p. 50](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=51) · [Pedestrian refuges, printed p. 76](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=77)
