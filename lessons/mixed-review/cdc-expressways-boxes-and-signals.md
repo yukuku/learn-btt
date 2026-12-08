@@ -68,6 +68,8 @@ The **double** yellow zigzag is the marking for **no stopping at all times**. Fo
 
 ### Follow-up · White lines and white zigzags
 
+**At the side of the road**, a single solid white line can be an **edge line** showing the edge of the carriageway or the boundary of an expressway shoulder. White zigzags can also run along the kerb near a zebra crossing. Double solid white lines mark the centre of a two-way road or separate lanes. The paired kerbside marking in Q18 uses yellow. [Traffic Signs Rules, Schedule, Part III](https://sso.agc.gov.sg/SL/RTA1961-R33)
+
 ![Three two-way roads compare a broken white centre line, one solid white centre line and two parallel solid white centre lines.](../08b-markings-along-road/white-centre-lines.png)
 
 | White marking | What it means in the layout shown |
