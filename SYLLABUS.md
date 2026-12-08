@@ -37,7 +37,7 @@ The learner is preparing for Class 3A. The standard BTT scope is shared with Cla
 ### Parts A and C
 
 - [ ] pp. 3–8 · Licence and fitness requirements, licence classes, the testing sequence, provisional licences, validity, new drivers, DIPS, medical examinations, and official portals.
-- [ ] p. 80 onwards · URA and HDB parking, lane-use and variable message signs, tunnel emergencies, eco-driving, vehicle security, and the Motor Claims Framework.
+- [ ] pp. 80–89, §§253–292 · URA and HDB parking, lane-use and variable message signs, tunnel emergencies, eco-driving, vehicle security, and the Motor Claims Framework. [Lesson 18](lessons/18-practical-motoring/lesson.md).
 
 ## Readiness checks
 

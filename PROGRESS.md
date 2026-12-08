@@ -60,6 +60,8 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 17 · Special zones, tunnels and new vehicle types](lessons/17-special-zones-and-tunnels/lesson.md) is ready. Resume with the lesson and then [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) and its reasoning check. It covers the last Part B material on printed pp. 75–79. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
 
+[Lesson 18 · Parking, tunnel emergencies and vehicle responsibilities](lessons/18-practical-motoring/lesson.md) and [Quiz 18](lessons/18-practical-motoring/quiz.md) are ready for after Quiz 17. They cover Part C, printed pp. 80–89, including public car parks, tunnel signs and incidents, eco-driving, vehicle security and the Motor Claims Framework.
+
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
 ## Study record
