@@ -85,6 +85,8 @@ The additional Lesson 5A charts and most figures from Lessons 5B–19 use crops 
 
 - The probation plate in Lesson 19 is from *Basic Theory of Driving*. The other figures are original diagrams of vehicle seating, licence steps, outside-view plate positions and demerit-point rules based on the handbook, current rules and published Traffic Police guidance. [Printed p. 5](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=6) · [New Drivers Rules](https://sso.agc.gov.sg/SL/RTA1961-R32?ViewType=Advance) · [SPF DIPS](https://www.police.gov.sg/knowledge-hub/traffic/traffic-matters/driver-improvement-points-system)
 
+- The Mixed Review comparison of Ahead Only and One-Way Traffic uses the original Traffic Police handbook sign artwork with added letters. The other figures on the page reuse credited lesson artwork. [Printed p. 9](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=10) · [Printed p. 20](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=21)
+
 ## Illustrated glossary
 
 - The glossary reuses the credited lesson images above. The diagrams for lane and carriageway, road edges, a pedestrian refuge, and the crest or brow of a hill are original teaching illustrations. [Keep-left and overtaking, printed p. 50](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=51) · [Pedestrian refuges, printed p. 76](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=77)
