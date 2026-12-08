@@ -66,6 +66,21 @@ If you are **going straight** and a queue leaves room for only part of your car 
 
 The **double** yellow zigzag is the marking for **no stopping at all times**. For a planned passenger pickup, choose another spot even if the passenger is ready. The stricter marking keeps the kerb clear even of a brief passenger stop. [Traffic Police handbook, p. 38](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=39) · [Lesson 8B, yellow zigzags](../08b-markings-along-road/lesson.md#yellow-zigzags-by-the-kerb)
 
+### Follow-up · White lines and white zigzags
+
+![Three two-way roads compare a broken white centre line, one solid white centre line and two parallel solid white centre lines.](../08b-markings-along-road/white-centre-lines.png)
+
+| White marking | What it means in the layout shown |
+| --- | --- |
+| One solid line along the centre of a two-way road | Keep left. Cross only when the road ahead is visibly clear and the move is safe and otherwise allowed. No parking on either side at any time. |
+| Two parallel solid lines along the centre | Keep entirely to the left. Do not cross the lines. No parking on either side at any time. |
+
+A solid white line **across** your approach can be a **stop line**. It marks where you stop when the applicable sign, signal or direction requires it. [Handbook, centre lines, p. 37](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=38) · [Stop line, p. 35](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=36)
+
+![Two rows of white zigzags mark the edges of the same approach, immediately before the zebra crossing’s broad white stripes.](../08d-crossings-and-road-arrows/white-zigzags.png)
+
+**White zigzags** mark the area around a **zebra crossing**. Do not pull over there to park, wait or pick up or drop off passengers. Stay behind vehicles approaching the crossing within the marked area and behind vehicles stopped to give way. Stop when required to give way or to avoid a collision. The two rows in the illustration mark the sides of the same approach. The crossing rules apply to the marked area, without a separate stricter category for two white zigzag rows. [Handbook, p. 42](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=43) · [Road Traffic (Pedestrian Crossings) Rules, rules 2, 10 and 11](https://sso.agc.gov.sg/SL/RTA1961-R24)
+
 ## Q21 · The officer’s right and left
 
 > The Police officer is signalling
