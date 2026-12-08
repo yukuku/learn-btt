@@ -89,6 +89,8 @@ The additional Lesson 5A charts and most figures from Lessons 5B–19 use crops 
 
 - The CDC practice review uses original junction and hazard diagrams. Its one-way junction drawing incorporates Traffic Police handbook crops of Turn Left Only, No Entry and One-Way Street. [Printed p. 9](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=10) · [Printed p. 11](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=12) · [Printed p. 20](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=21)
 
+- The signs-and-junctions practice review uses Traffic Police handbook crops for the six sign choices. Its three-car junction is redrawn from the scenario as a teaching diagram. [Printed p. 10](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=11) · [Printed pp. 14–16](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=15) · [Printed p. 20](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=21) · [Junction priority, printed p. 52](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=53)
+
 ## Illustrated glossary
 
 - The glossary reuses the credited lesson images above. The diagrams for lane and carriageway, road edges, a pedestrian refuge, and the crest or brow of a hill are original teaching illustrations. [Keep-left and overtaking, printed p. 50](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=51) · [Pedestrian refuges, printed p. 76](https://www.police.gov.sg/docs/spf/SPF/Knowledge-Hub/Traffic/BT-ENG-24126.pdf#page=77)

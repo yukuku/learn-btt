@@ -101,6 +101,7 @@ After each study exchange, update this file with the result, open review items, 
 
 ## Review queue
 
+- [Practice review · Signs and junctions](lessons/mixed-review/cdc-signs-and-junctions.md) · Three reported misses. Q4 recognise the upright warning triangle and distinguish Give Way. Q8 match the handbook’s “traffic joining from the right and left” to the symmetrical Y. Q23 trace the paths before applying priority. At the uncontrolled junction shown, B turns right and gives way to straight-going A. Neither A nor C is required to give way to B.
 - [CDC practice review](lessons/mixed-review/cdc-four-questions.md) · Four reported misses. Q6 signal after passing a left side road before pulling in, Q19 slow down and make space safely to the left for an oncoming vehicle crossing the centre line, Q20 follow the flow of the cross street if turning into it, and Q37 anticipate a child following a ball into the road. Recheck these in fresh scenarios.
 - Season-parking time restrictions · Quiz 18 Q3 missed. At 1 pm Sunday, an overnight-only restriction is outside its hours, while the other sign expressly reserves lots all day Sunday and on public holidays. Recheck with different hours.
 - Tunnel VMS placement · Quiz 18 Q7 missed. Arterial signs are on approach roads leading to a tunnel, entrance signs are at the start of the slip road, and tunnel signs are inside the tunnel. Recheck location and route choice.
