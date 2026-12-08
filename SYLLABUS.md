@@ -32,7 +32,7 @@ The learner is preparing for Class 3A. The standard BTT scope is shared with Cla
 - [x] pp. 62–64, §§143–173 · Pedestrians, cyclists, emergency vehicles and general safe driving. [Lesson 14](lessons/14-sharing-the-road/lesson.md).
 - [x] pp. 65–70, §§174–209 · Defensive driving, traffic-light junctions and roadworthiness. [Lesson 15](lessons/15-defensive-driving-and-roadworthiness/lesson.md).
 - [x] pp. 71–74, §§209(j)–223 · Car exterior, dashboard, driving controls, work-zone signs and temporary road layouts. [Lesson 16](lessons/16-car-controls-and-work-zones/lesson.md).
-- [ ] pp. 75–79, §§224–252 · Friendly Streets, School Zones, Silver Zones, daily tunnel driving, autonomous vehicles on trial, and electric motorcycles. [Lesson 17](lessons/17-special-zones-and-tunnels/lesson.md).
+- [x] pp. 75–79, §§224–252 · Friendly Streets, School Zones, Silver Zones, daily tunnel driving, autonomous vehicles on trial, and electric motorcycles. [Lesson 17](lessons/17-special-zones-and-tunnels/lesson.md).
 
 ### Parts A and C
 

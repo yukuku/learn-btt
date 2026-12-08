@@ -58,9 +58,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 16 · Car parts, controls and work zones](lessons/16-car-controls-and-work-zones/lesson.md) is complete. [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) scored **14/14** (B A C A C B B C A C B A C B), with no guesses marked. The learner correctly explained that moving into the open lane in good time avoids cutting into another lane and that the safety truck protects the workers. Feedback explained that the impact-absorbing truck acts as a mobile barrier between traffic and the work area.
 
-[Lesson 17 · Special zones, tunnels and new vehicle types](lessons/17-special-zones-and-tunnels/lesson.md) is ready. Resume with the lesson and then [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) and its reasoning check. It covers the last Part B material on printed pp. 75–79. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
+[Lesson 17 · Special zones, tunnels and new vehicle types](lessons/17-special-zones-and-tunnels/lesson.md) is complete. [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) scored **15/16** (B C A B C A C B A C B A B A C A), with no guesses marked. Q16 was the only miss. Rule 19 includes exactly 15 kW in Class 2B and exactly 25 kW in Class 2A. The learner correctly explained the need to use their own judgement near a crossing. Feedback added that the AV can brake sharply for a partly hidden pedestrian, so slowing early and keeping space gives the following driver time and room to stop.
 
-[Lesson 18 · Parking, tunnel emergencies and vehicle responsibilities](lessons/18-practical-motoring/lesson.md) and [Quiz 18](lessons/18-practical-motoring/quiz.md) are ready for after Quiz 17. They cover Part C, printed pp. 80–89, including public car parks, tunnel signs and incidents, eco-driving, vehicle security and the Motor Claims Framework.
+[Lesson 18 · Parking, tunnel emergencies and vehicle responsibilities](lessons/18-practical-motoring/lesson.md) is ready. Resume with the lesson and then [Quiz 18](lessons/18-practical-motoring/quiz.md) and its reasoning check. It covers Part C, printed pp. 80–89, including public car parks, tunnel signs and incidents, eco-driving, vehicle security and the Motor Claims Framework. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -94,9 +94,11 @@ After each study exchange, update this file with the result, open review items, 
 | 7 Dec 2026 | [Quiz 14](lessons/14-sharing-the-road/quiz.md) · Sharing the road and driving considerately | Multiple choice 12/12. Cyclist clearance reasoning correct. Reaction distance correctly rechecked. |
 | 7 Dec 2026 | [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) · Defensive driving and roadworthiness | Multiple choice 14/14. Gap rationale correct in principle. Feedback clarified the 2-second move-off pause and the fixed-point check for at least 3 seconds while following. |
 | 8 Dec 2026 | [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) · Car parts, controls and work zones | Multiple choice 14/14. Correct reasoning on moving over early and the workers protected by the safety truck. |
+| 8 Dec 2026 | [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) · Special zones, tunnels and new vehicle types | Multiple choice 15/16. Q16 missed on the exact motorcycle power cutoffs. Correct reasoning on independent judgement when following an AV. |
 
 ## Review queue
 
+- Electric motorcycle licence cutoffs · Quiz 17 Q16 missed. The learner chose Class 2A at 15 kW and Class 2 at 25 kW. The upper limits are inclusive in Class 2B and Class 2A respectively. Follow-up recall asks how to classify 15.1 kW and exactly 25 kW. Recheck in mixed review.
 - Traffic-light queues and moving following gaps · Quiz 15 Q10–Q11 were correct. Include the 2 m stopped gap, the 2-second move-off pause, and the 3-second fixed-point check while following in a later mixed review.
 - Dipped headlights · Quiz 12 Q2 was corrected in Quiz 13 Q11 and the mirror-glare reasoning check. Include in cumulative review.
 - Reaction distance · Quiz 13 reasoning initially used shorter reaction time. Quiz 14 Q12 correctly rechecked that lower speed shortens the distance travelled in the same reaction time.
