@@ -38,6 +38,7 @@ To resume in a new chat, say **Open repo yukuku/learn-btt and continue**.
 | 16 · Car parts, controls and work zones | [Lesson 16](lessons/16-car-controls-and-work-zones/lesson.md) | [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) |
 | 17 · Special zones, tunnels and new vehicle types | [Lesson 17](lessons/17-special-zones-and-tunnels/lesson.md) | [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) |
 | 18 · Parking, tunnel emergencies and vehicle responsibilities | [Lesson 18](lessons/18-practical-motoring/lesson.md) | [Quiz 18](lessons/18-practical-motoring/quiz.md) |
+| 19 · Driving licences, tests and demerit points | [Lesson 19](lessons/19-driving-licences-and-dips/lesson.md) | [Quiz 19](lessons/19-driving-licences-and-dips/quiz.md) |
 
 Each lesson has its own folder with separate Markdown files and embedded pictures for the lesson and quiz.
 

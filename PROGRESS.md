@@ -62,6 +62,8 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 18 · Parking, tunnel emergencies and vehicle responsibilities](lessons/18-practical-motoring/lesson.md) is ready. Resume with the lesson and then [Quiz 18](lessons/18-practical-motoring/quiz.md) and its reasoning check. It covers Part C, printed pp. 80–89, including public car parks, tunnel signs and incidents, eco-driving, vehicle security and the Motor Claims Framework. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
 
+[Lesson 19 · Driving licences, tests and demerit points](lessons/19-driving-licences-and-dips/lesson.md) and [Quiz 19](lessons/19-driving-licences-and-dips/quiz.md) are ready for after Quiz 18. They cover Part A, printed pp. 3–8. The lesson gives the December 2026 and announced 1 January 2027 DIPS rules by date. After Quiz 19, continue with mixed review and the timed mock readiness checks.
+
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
 ## Study record
@@ -94,11 +96,11 @@ After each study exchange, update this file with the result, open review items, 
 | 7 Dec 2026 | [Quiz 14](lessons/14-sharing-the-road/quiz.md) · Sharing the road and driving considerately | Multiple choice 12/12. Cyclist clearance reasoning correct. Reaction distance correctly rechecked. |
 | 7 Dec 2026 | [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) · Defensive driving and roadworthiness | Multiple choice 14/14. Gap rationale correct in principle. Feedback clarified the 2-second move-off pause and the fixed-point check for at least 3 seconds while following. |
 | 8 Dec 2026 | [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) · Car parts, controls and work zones | Multiple choice 14/14. Correct reasoning on moving over early and the workers protected by the safety truck. |
-| 8 Dec 2026 | [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) · Special zones, tunnels and new vehicle types | Multiple choice 15/16. Q16 missed on the exact motorcycle power cutoffs. Correct reasoning on independent judgement when following an AV. |
+| 8 Dec 2026 | [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) · Special zones, tunnels and new vehicle types | Multiple choice 15/16. Q16 missed on the exact motorcycle power cutoffs. Correct reasoning on independent judgement when following an AV. Follow-up correctly classified 15.1 kW and 25 kW as Class 2A. |
 
 ## Review queue
 
-- Electric motorcycle licence cutoffs · Quiz 17 Q16 missed. The learner chose Class 2A at 15 kW and Class 2 at 25 kW. The upper limits are inclusive in Class 2B and Class 2A respectively. Follow-up recall asks how to classify 15.1 kW and exactly 25 kW. Recheck in mixed review.
+- Electric motorcycle licence cutoffs · Quiz 17 Q16 missed. The learner chose Class 2A at 15 kW and Class 2 at 25 kW. The upper limits are inclusive in Class 2B and Class 2A respectively. Follow-up recall on 8 Dec correctly classified both 15.1 kW and exactly 25 kW as Class 2A. Recheck the boundaries later in mixed review.
 - Traffic-light queues and moving following gaps · Quiz 15 Q10–Q11 were correct. Include the 2 m stopped gap, the 2-second move-off pause, and the 3-second fixed-point check while following in a later mixed review.
 - Dipped headlights · Quiz 12 Q2 was corrected in Quiz 13 Q11 and the mirror-glare reasoning check. Include in cumulative review.
 - Reaction distance · Quiz 13 reasoning initially used shorter reaction time. Quiz 14 Q12 correctly rechecked that lower speed shortens the distance travelled in the same reaction time.
