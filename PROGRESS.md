@@ -2,7 +2,7 @@
 
 ## Active checkpoint
 
-Updated 7 December 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
+Updated 8 December 2026. Lesson 1 is complete. The learner scored 7/7 and correctly explained the action at STOP and GIVE WAY when the major road is clear. Feedback included that a safe gap is sufficient at GIVE WAY.
 
 Lesson 2 is complete. Quiz 2 scored 11/11. Both follow-up answers were correct. At No Waiting, the learner declined to wait and identified immediate pickup. At No Stopping, the learner stopped for a pedestrian already using the zebra crossing despite there being no vehicle ahead.
 
@@ -56,7 +56,9 @@ The [stop-line follow-up](lessons/08a-markings-across-road/quiz.md#follow-up) wa
 
 [Lesson 15 · Defensive driving and roadworthiness](lessons/15-defensive-driving-and-roadworthiness/lesson.md) is complete. [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) scored **14/14** (B A C A B C A B C A B C A B), with no guesses marked. The learner identified keeping space when moving off and described the moving gap in terms of three seconds. Feedback explained that the 2-second pause leaves room if the lead car stops again, and that the moving gap is timed between the two cars passing the same fixed point.
 
-[Lesson 16 · Car parts, controls and work zones](lessons/16-car-controls-and-work-zones/lesson.md) is ready. Resume with the lesson and then [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) and its reasoning check. It covers printed pp. 71–74, including the exterior, dashboard, driving controls, work-zone layouts and signs, and safety trucks. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
+[Lesson 16 · Car parts, controls and work zones](lessons/16-car-controls-and-work-zones/lesson.md) is complete. [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) scored **14/14** (B A C A C B B C A C B A C B), with no guesses marked. The learner correctly explained that moving into the open lane in good time avoids cutting into another lane and that the safety truck protects the workers. Feedback explained that the impact-absorbing truck acts as a mobile barrier between traffic and the work area.
+
+[Lesson 17 · Special zones, tunnels and new vehicle types](lessons/17-special-zones-and-tunnels/lesson.md) is ready. Resume with the lesson and then [Quiz 17](lessons/17-special-zones-and-tunnels/quiz.md) and its reasoning check. It covers the last Part B material on printed pp. 75–79. Check the commencement date for the announced alcohol limits if the learner continues into 2027.
 
 After each study exchange, update this file with the result, open review items, and exact next step. Check off a [syllabus item](SYLLABUS.md) once it has been taught and checked and any misunderstandings corrected. Keep lesson and quiz materials in their lesson folders.
 
@@ -89,6 +91,7 @@ After each study exchange, update this file with the result, open review items, 
 | 7 Dec 2026 | [Quiz 13](lessons/13-following-distance-and-reversing/quiz.md) · Moving off, following distance and reversing | Multiple choice 11/11. Mirror-glare reasoning correct. Feedback clarified reaction time versus reaction distance. |
 | 7 Dec 2026 | [Quiz 14](lessons/14-sharing-the-road/quiz.md) · Sharing the road and driving considerately | Multiple choice 12/12. Cyclist clearance reasoning correct. Reaction distance correctly rechecked. |
 | 7 Dec 2026 | [Quiz 15](lessons/15-defensive-driving-and-roadworthiness/quiz.md) · Defensive driving and roadworthiness | Multiple choice 14/14. Gap rationale correct in principle. Feedback clarified the 2-second move-off pause and the fixed-point check for at least 3 seconds while following. |
+| 8 Dec 2026 | [Quiz 16](lessons/16-car-controls-and-work-zones/quiz.md) · Car parts, controls and work zones | Multiple choice 14/14. Correct reasoning on moving over early and the workers protected by the safety truck. |
 
 ## Review queue
 
